@@ -8,12 +8,14 @@
 :root{--ink:#263e39;--green:#3f806a;--cream:#fffaf0;--line:#d8e4d2}body{background:radial-gradient(ellipse at 50% 0,#f5f7dc,#dce9d7 60%,#c5dcc7);font-weight:600}.shell{max-width:1440px;grid-template-columns:minmax(0,1fr) 300px;gap:16px;padding:18px}.top{padding:5px 0}.brand .emblem{background:#ecce74;border:2px solid #faf8e9;box-shadow:0 5px 0 #a5834b44;border-radius:20px}.hud .pill{box-shadow:0 2px 8px #395b3c18;border:1px solid white}.game{background:#c0d8a6;border:4px solid #fdf9e9;box-shadow:0 11px 22px #3d5d3940;border-radius:28px}.card{border:1px solid #fff;border-radius:20px;background:#fdfbf0;box-shadow:0 5px 15px #3d5d3918}.card h2{font-size:16px}.modebar{grid-column:1/-1;display:flex;gap:8px;padding:6px;background:#fbfaec;border-radius:17px;box-shadow:0 3px 9px #4f684522}.modebar button{padding:11px 8px;flex:1;border-radius:12px;background:transparent;color:#547068;font-size:14px}.modebar button.active{background:#3d8066;color:white;box-shadow:0 2px 4px #34584030}.modebar button:active{transform:scale(.97)}.citydock{display:none;background:#fffaf0;border-top:2px solid #efead7;padding:10px 12px 12px}.citydock.visible{display:block}.dockhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:9px}.dockhead b{font-size:14px}.dockhead button{border-radius:10px;background:#e6edda;padding:7px 9px;font-size:12px}.catalog{display:flex;gap:7px;overflow-x:auto;padding:3px 2px 7px;scrollbar-width:thin}.catalog button{flex:0 0 92px;min-height:76px;border-radius:13px;background:#f4f1e1;border:2px solid #e4e4ce;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:12px}.catalog button.active{border-color:#3d8066;background:#e5f0d8}.catalog button .ico{font-size:23px;line-height:1.2}.catalog button small{font-size:11px;color:#856431}.citypanel{display:none}.citypanel.visible{display:block}.citystat{display:grid;grid-template-columns:1fr 1fr;gap:8px}.citystat div{border-radius:12px;background:#edf1e2;padding:10px 9px;font-size:12px}.citystat strong{display:block;font-size:21px;color:#3e7256;line-height:1.4}.service{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:10px 0;font-size:12px}.service .meter{flex:1;margin:0;height:7px}.service strong{min-width:56px;text-align:right}.citypanel .btn{width:100%;margin-top:9px;padding:9px 11px;font-size:13px}.citypanel p{font-size:12px;line-height:1.55;color:#667960}.citypanel h3{font-size:14px;margin:12px 0 5px}.citypanel .badge{background:#f4e0a2;color:#795d32;border-radius:10px;padding:7px;font-size:12px}.roomstatus{background:#edf1df;padding:10px;border-radius:12px;margin:10px 0;font-size:13px}.roomstatus b{font-size:18px}.roomstatus span{display:block;color:#667960;font-size:12px;margin-top:4px}.modebar button:focus-visible,.catalog button:focus-visible{outline:3px solid #e5ae49}.citydock .hint{font-size:12px;color:#557060;line-height:1.4;margin:0}.dockhead .mini{display:flex;gap:6px}.side .card:first-child{grid-column:auto}@media(max-width:850px){.shell{grid-template-columns:1fr;padding:8px;gap:9px}.modebar{gap:3px}.modebar button{font-size:12px;padding:9px 3px}.side{grid-template-columns:1fr 1fr}.citypanel{grid-column:1/-1}.side .card:first-child{grid-column:1/-1}.dockhead b{font-size:12px}.catalog button{flex-basis:81px;min-height:70px}.catalog button .ico{font-size:20px}.citydock{padding:8px}.dockhead .mini button{font-size:11px;padding:6px}.game{border-width:3px}.citypanel.visible{display:block}}@media(max-width:430px){.side{grid-template-columns:1fr}.side .card{grid-column:1/-1}.modebar button{white-space:nowrap}.bottommap span{max-width:110px}}
 </style><style>
 .game.buildmode{display:flex;flex-direction:column}.game.buildmode .mapbar{position:relative;top:auto;left:auto;right:auto;order:0;padding:9px 10px;background:#f9f8e9}.game.buildmode .citydock{order:1;border-top:0;border-bottom:1px solid #d7ddc7;padding:7px 9px 4px}.game.buildmode canvas{order:2}.game.buildmode .bottommap{order:3}.game.buildmode .toast{bottom:58px}.citydock .catalog button{flex-basis:77px;min-height:65px}.citydock .catalog button .ico{font-size:20px}.citydock .catalog button b{font-size:12px}.citydock .catalog button small{font-size:10px}.dockhead{margin-bottom:3px;flex-wrap:wrap}.dockhead b{flex:1;min-width:140px}.dockhead button.active{background:#3d8066;color:white}.maptools{display:flex;align-items:center;gap:5px;margin:3px 0 4px}.maptools button{background:#e9eadc;border:1px solid #d8decb;border-radius:9px;padding:6px 9px;min-width:31px;font-size:12px}.maptools button:hover{background:#dce9d4}.maptools span{font-size:11px;color:#63806b;margin-left:auto}.citypanel .complaints{margin:9px 0 8px;display:flex;flex-direction:column;gap:6px}.citypanel .complaint{font-weight:600;line-height:1.5;background:#ffeddc;border:1px solid #efd8bc;border-radius:11px;padding:9px;font-size:12px;color:#765134}.citypanel .complaint b{display:block;color:#a25f3c;font-size:12px}.citypanel .complaint.good{background:#e6f1da;color:#4b7252;border-color:#c5dfc0}.citypanel .service strong{min-width:43px}.citypanel .service{margin:8px 0}.citypanel .aspiration{font-size:11px;margin:4px 0}.citypanel .caption{font-size:10px;color:#7a8b75}.citypanel .badge{margin-top:8px}.game.buildmode .bottommap .dpad{display:none}.citypanel h2{display:flex;justify-content:space-between;align-items:center}.citypanel h2 small{font-size:11px;color:#7d8e78}.citypanel .citystat div{padding:8px}.citypanel .citystat strong{font-size:20px}.citydock .hint{font-size:11px;margin-bottom:4px}.maptools .navdir{display:flex;gap:3px}.maptools .navdir button{padding:5px 8px}.maptools .zoomval{margin-left:0;min-width:38px;text-align:center}.game.buildmode .mapbar .location{box-shadow:none;background:#e6efdb}.game.buildmode .mapbar .action{box-shadow:none;background:#e6efdb}.game.buildmode .mapbar{background:#faf8ec}.citypanel .report{padding:7px 9px;border-radius:11px;background:#e6eddc;color:#4a7056;font-size:12px}.citypanel .service .meter div.danger{background:#d59a6f}.game.buildmode .citydock{box-shadow:0 2px 0 #89947920}.citydock .catalog{padding-bottom:4px}@media(max-width:850px){.game.buildmode .mapbar{padding:5px 7px}.game.buildmode .citydock{padding:5px 6px}.citydock .catalog button{min-height:57px;flex-basis:70px}.dockhead .mini button{padding:5px 6px}.maptools span{font-size:10px}.maptools button{padding:5px 7px}.citydock .catalog button .ico{font-size:18px}}
+</style><style>
+.timepill{display:flex;gap:7px;align-items:center;background:#374e42!important;color:#fff9de;border:1px solid #647e64!important}.timepill strong{font-size:14px}.timepill small{color:#e0e3bd;font-size:11px}.farmstrip{display:none;margin:0;padding:8px 10px;gap:6px;background:#faf8e8;border-bottom:1px solid #dddcc8;align-items:center;flex-wrap:wrap}.farmstrip.visible{display:flex}.farmstrip button{border:1px solid #d9e1ca;background:#e9efda;border-radius:9px;padding:8px 10px;font-size:12px;font-weight:700}.farmstrip button.primary{background:#457b5f;color:#fff;border-color:#457b5f}.farmstrip .summary{font-size:12px;color:#55765d;margin-left:auto}.game.farmmode .mapbar{position:relative;top:auto;left:auto;right:auto;padding:8px;background:#fdf9eb}.game.farmmode .mapbar .location,.game.farmmode .mapbar .action{box-shadow:none;background:#e6efdb}.farmmanager{display:none}.farmmanager.visible{display:block}.farmmanager h2{margin-bottom:8px}.farmmanager .statusgrid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.farmmanager .statusgrid div{padding:9px;background:#e7edda;border-radius:11px;font-size:12px}.farmmanager .statusgrid strong{display:block;font-size:16px;color:#4b795d}.farmmanager .btn{width:100%;padding:8px;margin-top:7px;font-size:12px}.farmmanager p{font-size:12px;line-height:1.55;color:#687d67;margin:7px 0}.workcard{border:1px solid #dce4d0;background:#f0f4e5;border-radius:12px;margin:6px 0;padding:9px}.workcard b{font-size:14px}.workcard p{font-size:12px;margin:5px 0}.workcard .btn{font-size:12px;padding:8px 12px}.workgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}.workgrid button{background:#f4edcf;border:2px solid #dfd4ae;color:#655a3c;height:65px;border-radius:13px;font-size:29px;box-shadow:0 3px 0 #cbb88c}.workgrid button.done{background:#e4edd7;border-color:#c4d8b4;opacity:.5}.workgrid button:disabled{cursor:default}.daytag{display:inline-flex;align-items:center;font-size:12px;border-radius:9px;background:#eaf1dd;padding:6px 9px;color:#4d7855}.villageboard{font-size:12px;background:#f0dca7;border-radius:9px;padding:7px 10px;margin:7px 0}.jobprogress{font-size:14px;font-weight:800;color:#407d5e}.workerbadge{padding:8px;background:#fff5d8;border-radius:9px;font-size:12px;margin:7px 0}.game.farmmode .toast{bottom:60px}.game.farmmode .bottommap .dpad{display:grid}.farmmanager .workerline{display:flex;justify-content:space-between;font-size:12px;margin:8px 0;padding:6px;background:#e9efdc;border-radius:9px}.farmmanager .workerline b{font-size:12px}@media(max-width:850px){.farmmanager.visible{grid-column:1/-1}.farmstrip{padding:6px;gap:4px}.farmstrip button{padding:6px 8px;font-size:11px}.farmstrip .summary{font-size:11px;margin-left:0}.timepill{gap:4px}.timepill strong{font-size:12px}.timepill small{font-size:10px}.game.farmmode .mapbar{padding:5px 7px}.game.farmmode .bottommap .dpad{display:grid}}@media(min-width:851px){.game.farmmode .bottommap .dpad{display:none}}
 </style></head>
 <body>
 <main class="shell">
-<header class="top"><div class="brand"><div class="emblem">🌱</div><div><h1>별빛마을 탐험대</h1><small>사회 탐험가의 작은 농장</small></div></div><div class="hud"><div class="pill">🪙 <strong id="coin">0</strong> 골드</div><div class="pill">🧺 열매 <strong id="fruitCount">0</strong></div><div class="pill">⭐ 레벨 <strong id="level">1</strong></div><button class="pill" id="help">?</button></div></header>
-<nav class="modebar" aria-label="게임 모드"><button data-mode="farm">🌾 농장</button><button data-mode="map">🧭 마을 탐험</button><button data-mode="town">🏗️ 마을 건설</button><button data-mode="home">🏡 집 꾸미기</button></nav><section class="game"><div class="mapbar"><div class="location" id="location">🏡 나의 농장</div><button class="action" id="mapBtn">🗺️ 마을 지도</button></div><canvas id="world" width="900" height="650" tabindex="0" aria-label="캐릭터가 이동할 수 있는 농장과 마을 지도"></canvas><div id="toast" class="toast" role="status"></div><div class="bottommap"><span>지도나 건물을 눌러 이동해요</span><div class="dpad"><button class="up" data-dir="up">▲</button><button class="left" data-dir="left">◀</button><button class="down" data-dir="down">▼</button><button class="right" data-dir="right">▶</button></div><button class="btn alt" id="backFarm">🏡 농장</button><button class="btn" id="interact">대화 / 행동</button></div><div id="citydock" class="citydock"><div class="dockhead"><b id="docktitle">건설 도구</b><div class="mini"><button id="expandBtn">토지 확장</button><button id="removeBtn">철거 / 이동</button></div></div><div class="catalog" id="catalog"></div><p class="hint" id="buildHint"></p></div></section>
-<aside class="side"><div class="card citypanel" id="citypanel"></div><div class="card" id="goalCard"><div class="foot"><h2>📒 탐험 수첩</h2><span class="tag">4학년 2학기</span></div><div class="quest"><i id="q1">○</i><div><b>마을 탐험</b><small id="goal1">3곳에서 주민 퀘스트 해결</small></div></div><div class="quest"><i id="q2">○</i><div><b>열매 판매</b><small id="goal2">열매를 판매해 씨앗 자금 마련</small></div></div><div class="quest"><i id="q3">○</i><div><b>농장을 성장시키기</b><small id="goal3">농작물 6개 수확</small></div></div><div class="meter"><div id="progress" style="width:0"></div></div><p class="help" id="tip">먼저 지도에서 마을을 선택해 주민을 만나 보세요!</p></div><div class="card"><h2>🎒 가방</h2><div class="bag" id="bag"></div></div><div class="card"><h2>🚏 이동하기</h2><div class="nav"><button data-scene="farm">🏡 농장</button><button data-scene="civic">🏛️ 자치마을</button><button data-scene="green">🌳 푸른마을</button><button data-scene="city">🏙️ 도시마을</button></div><p class="help">PC는 방향키 또는 WASD, 모바일은 지도 터치 또는 방향 버튼을 사용하세요.</p></div><div class="card foot"><small>진행 상황은 이 기기에 저장</small><button class="linklike" id="reset">새 게임</button></div></aside>
+<header class="top"><div class="brand"><div class="emblem">🌱</div><div><h1>별빛마을 탐험대</h1><small>사회 탐험가의 작은 농장</small></div></div><div class="hud"><div class="pill timepill" id="timepill"><strong id="dayView">1일</strong><small id="clockView">☀️ 08:00</small></div><div class="pill">🪙 <strong id="coin">0</strong> 골드</div><div class="pill">🧺 열매 <strong id="fruitCount">0</strong></div><div class="pill">⭐ 레벨 <strong id="level">1</strong></div><button class="pill" id="help">?</button></div></header>
+<nav class="modebar" aria-label="게임 모드"><button data-mode="farm">🌾 농장</button><button data-mode="map">🧭 마을 탐험</button><button data-mode="town">🏗️ 마을 건설</button><button data-mode="home">🏡 집 꾸미기</button></nav><section class="game"><div class="mapbar"><div class="location" id="location">🏡 나의 농장</div><button class="action" id="mapBtn">🗺️ 마을 지도</button></div><div id="farmstrip" class="farmstrip"><button class="primary" id="farmBuy">농지 확장</button><button id="farmStaff">직원 고용</button><button id="farmJob">아르바이트</button><button id="farmSleep">하루 쉬기</button><span class="summary" id="farmSummary"></span></div><canvas id="world" width="900" height="650" tabindex="0" aria-label="캐릭터가 이동할 수 있는 농장과 마을 지도"></canvas><div id="toast" class="toast" role="status"></div><div class="bottommap"><span>지도나 건물을 눌러 이동해요</span><div class="dpad"><button class="up" data-dir="up">▲</button><button class="left" data-dir="left">◀</button><button class="down" data-dir="down">▼</button><button class="right" data-dir="right">▶</button></div><button class="btn alt" id="backFarm">🏡 농장</button><button class="btn" id="interact">대화 / 행동</button></div><div id="citydock" class="citydock"><div class="dockhead"><b id="docktitle">건설 도구</b><div class="mini"><button id="expandBtn">토지 확장</button><button id="removeBtn">철거 / 이동</button></div></div><div class="catalog" id="catalog"></div><p class="hint" id="buildHint"></p></div></section>
+<aside class="side"><div class="card farmmanager" id="farmmanager"></div><div class="card citypanel" id="citypanel"></div><div class="card" id="goalCard"><div class="foot"><h2>📒 탐험 수첩</h2><span class="tag">4학년 2학기</span></div><div class="quest"><i id="q1">○</i><div><b>마을 탐험</b><small id="goal1">3곳에서 주민 퀘스트 해결</small></div></div><div class="quest"><i id="q2">○</i><div><b>열매 판매</b><small id="goal2">열매를 판매해 씨앗 자금 마련</small></div></div><div class="quest"><i id="q3">○</i><div><b>농장을 성장시키기</b><small id="goal3">농작물 6개 수확</small></div></div><div class="meter"><div id="progress" style="width:0"></div></div><p class="help" id="tip">먼저 지도에서 마을을 선택해 주민을 만나 보세요!</p></div><div class="card"><h2>🎒 가방</h2><div class="bag" id="bag"></div></div><div class="card"><h2>🚏 이동하기</h2><div class="nav"><button data-scene="farm">🏡 농장</button><button data-scene="civic">🏛️ 자치마을</button><button data-scene="green">🌳 푸른마을</button><button data-scene="city">🏙️ 도시마을</button></div><p class="help">PC는 방향키 또는 WASD, 모바일은 지도 터치 또는 방향 버튼을 사용하세요.</p></div><div class="card foot"><small>진행 상황은 이 기기에 저장</small><button class="linklike" id="reset">새 게임</button></div></aside>
 </main><div id="overlay" class="overlay" role="dialog" aria-modal="true"><div class="dialog" id="dialog"></div></div>
 <script>
 'use strict';
@@ -520,6 +522,285 @@ const oldRichPaint=paint;
 paint=function(){if(scene==='town'){cityGround(townGeo());return}oldRichPaint()};
 const oldTravelCity=travel;
 travel=function(to){lastPlan='';dragTown=null;oldTravelCity(to);if(to!=='town'){cityPeople=[];cityLayoutKey=''};};
+
+/* Day/night, rotating village requests, jobs, farm expansion and staff */
+const DAY_MS=180000,STAFF_COST=[45,80,120],STAFF_WAGES=[5,8,10];
+const FARM_LEVELS=[{cols:3,rows:2,cost:0},{cols:4,rows:3,cost:95},{cols:5,rows:4,cost:175},{cols:6,rows:5,cost:300}];
+let lastLifeTick=Date.now(),lifePanelSignature='',staffSprites=[],lifeTickCount=0,workSession=null,jobNonce=0;
+const priorInit=initCity;
+initCity=function(){priorInit();if(!Number.isFinite(s.day))s.day=1;if(!Number.isFinite(s.dayProgress))s.dayProgress=0;if(!Array.isArray(s.staff))s.staff=[];if(!s.dailyQuests||typeof s.dailyQuests!=='object')s.dailyQuests={};if(!s.dailyJobs||typeof s.dailyJobs!=='object')s.dailyJobs={};if(!Number.isFinite(s.farmLevel))s.farmLevel=s.plots.length>=30?3:s.plots.length>=20?2:s.plots.length>=12?1:0;
+ s.farmLevel=Math.max(0,Math.min(3,s.farmLevel));let level=FARM_LEVELS[s.farmLevel];while(s.plots.length<level.cols*level.rows)s.plots.push(null);
+ if(!Number.isFinite(s.totalJobs))s.totalJobs=0;if(!Number.isFinite(s.staffHarvest))s.staffHarvest=0;if(!Number.isFinite(s.questTotal))s.questTotal=Object.keys(s.done).length;
+};
+initCity();
+function hour(){return (6+s.dayProgress/DAY_MS*24)%24}
+function timeText(){let t=hour(),ih=Math.floor(t),m=Math.floor((t-ih)*60/10)*10;return (ih>=6&&ih<18?'☀️':'🌙')+' '+String(ih).padStart(2,'0')+':'+String(m).padStart(2,'0')}
+function clockHud(){ $('dayView').textContent=s.day+'일';$('clockView').textContent=timeText(); }
+function nextDay(manual=false){
+ s.day++;s.dayProgress=0;s.dailyQuests={};s.dailyJobs={};let wages=0,paused=0;
+ s.staff.forEach((emp,i)=>{let pay=STAFF_WAGES[emp.grade]||5;if(s.coins>=pay){s.coins-=pay;wages+=pay;emp.paid=true;emp.next=Date.now()+3500}else{emp.paid=false;paused++}});
+ save();update();clockHud();toast('🌅 '+s.day+'일 아침! 새로운 마을 의뢰와 아르바이트가 열렸어요.'+(wages?' 임금 -'+wages+'G':'')+(paused?' · 임금 미납 '+paused+'명':''));if(manual)close();
+}
+const oldReset=$('reset').onclick;
+$('farmSleep').onclick=()=>{modal('<h2>🌙 하루 쉬기</h2><p>다음 날 아침이 되면 주민들이 새 문제와 일거리를 준비해요. 고용한 직원의 하루 임금도 지급돼요.</p><div class="tag">'+s.day+'일 → '+(s.day+1)+'일</div>');row(button('아침까지 자기',()=>nextDay(true)),button('계속하기',close,true))};
+function farmWeather(){let time=hour();if(time>=5&&time<7)return '아침';if(time>=7&&time<17)return '낮';if(time>=17&&time<20)return '저녁';return '밤'}
+const questions={
+ c1:[
+ ['마을 놀이터에 새 시설을 설치해요. 어린이와 어른의 의견이 다르면?',['서로 원하는 이유를 듣고 함께 정하기','어른 의견만 따르기','다른 동네에 떠넘기기'],0,'주민 자치는 다양한 구성원의 의견을 듣는 데서 시작돼요.'],
+ ['주민 회의에서 공원 예산을 정해야 해요. 무엇을 먼저 해야 할까요?',['가장 큰 목소리만 듣기','필요한 시설과 예산을 함께 비교하기','아무에게도 알려 주지 않기'],1,'필요한 일과 사용할 수 있는 예산을 비교해 결정해요.'],
+ ['주민 모두에게 중요한 회의 결과는 어떻게 알려야 할까요?',['소수 친구에게만 말하기','회의 결과를 숨기기','안내문이나 게시판으로 공개하기'],2,'공개적인 안내는 주민들이 결정 과정을 알 수 있게 해요.'],
+ ['길을 정비할 장소를 골라야 해요. 가장 공정한 방법은?',['여러 곳의 위험과 주민 이용 상황 조사하기','친구 집 앞부터 무조건 정하기','제비뽑기로만 정하기'],0,'공공의 문제는 실제 상황과 자료를 바탕으로 해결해요.'],
+ ['회의에 참여하지 못한 주민은 어떻게 의견을 낼 수 있을까요?',['기회를 주지 않기','의견함이나 설문에 참여하기','회의를 방해하기'],1,'직접 만나지 못해도 여러 방법으로 의견을 모을 수 있어요.'],
+ ['주민 회의에서 서로 의견이 다를 때 필요한 태도는?',['비난하기','자기 생각만 고집하기','근거를 설명하고 상대를 존중하기'],2,'존중을 바탕으로 대화하면 함께 결정할 수 있어요.']
+ ],
+ c2:[
+ ['학교 앞 횡단보도가 위험해요. 의견을 모으는 좋은 방법은?',['학생·학부모·주민에게 조사하기','아무 기록 없이 혼자 판단하기','문제를 숨기기'],0,'관련된 여러 사람의 의견과 실제 상황을 조사해요.'],
+ ['주민 대표를 뽑을 때 지켜야 할 것은?',['친구만 투표하기','모두 공정하게 참여할 기회 주기','어떤 후보인지 알리지 않기'],1,'민주적인 선거에서는 공정한 참여 기회가 중요해요.'],
+ ['우리 마을 규칙을 정할 때 바람직한 것은?',['힘센 사람이 정하기','규칙을 아무 때나 바꾸기','주민이 함께 논의하고 약속을 지키기'],2,'규칙은 함께 만들고 함께 지키는 약속이에요.'],
+ ['도서관 이용 시간에 대한 의견이 나뉘었어요. 어떻게 조사할까요?',['이용자의 생활 시간을 조사하기','관심 없는 사람만 묻기','혼자 정하기'],0,'문제와 관련 있는 사람에게 필요한 정보를 조사해요.'],
+ ['투표에 참여할 수 있는 사람에게 필요한 정보는?',['후보 이름만 외우기','후보의 공약과 의견을 살펴보기','친구가 고른 사람만 찍기'],1,'후보의 약속과 생각을 비교한 뒤 판단하는 것이 좋아요.'],
+ ['회의에서 누군가의 생각이 자신과 다르면?',['말하지 못하게 하기','웃거나 놀리기','끝까지 듣고 자신의 생각 설명하기'],2,'민주적인 생활에는 서로의 의견을 존중하는 태도가 필요해요.']
+ ],
+ c3:[
+ ['투표로 정한 공원 계획에 반대하는 주민도 있어요. 어떻게 할까요?',['그 의견도 기록하고 보완할 방법 찾기','반대 주민을 내보내기','투표 결과를 무시하기'],0,'다수결을 하더라도 소수 의견을 존중해요.'],
+ ['주민에게 약속한 계획이 잘 진행되는지 알고 싶어요. 무엇을 할까요?',['소문만 믿기','진행 상황을 살펴보고 질문하기','관심을 끄기'],1,'주민은 지역의 결정과 실행 과정에 지속적으로 관심을 가져요.'],
+ ['우리 동네에서 모두가 이용하는 쉼터가 망가졌어요. 누가 해결에 참여할까요?',['한 사람만 책임지기','아무도 참여하지 않기','주민과 관련 기관이 협력하기'],2,'공동의 문제는 주민과 관련 기관이 함께 해결할 수 있어요.'],
+ ['놀이터 규칙을 어기는 친구가 있다면?',['규칙의 이유를 설명하고 지키자고 이야기하기','똑같이 규칙 어기기','무조건 화내기'],0,'공동체 규칙과 서로의 안전을 생각해요.'],
+ ['우리 반에서 다수결로 정한 결과가 마음에 들지 않아요. 어떻게 할까요?',['결과를 없애기','결과를 존중하고 보완 의견 내기','다른 친구를 탓하기'],1,'함께 정한 결정을 존중하며 개선 의견을 낼 수 있어요.'],
+ ['주민의 의견을 전달하는 바람직한 방법은?',['소문을 만들어 퍼뜨리기','무조건 불평하기','구체적인 문제와 해결 방법을 제안하기'],2,'문제와 해결 방안을 구체적으로 제안해야 의견을 전달하기 쉬워요.']
+ ],
+ g1:[
+ ['빗물이 고여 길이 미끄러워요. 먼저 할 일은?',['어디에 물이 고이는지 조사하기','그냥 기다리기','쓰레기를 버리기'],0,'지역 문제가 생긴 장소와 원인을 먼저 조사해요.'],
+ ['하천의 물고기가 줄었어요. 해결을 위해 필요한 자료는?',['동네 가게의 매출만 조사','하천 수질과 쓰레기 발생 상황','친구의 좋아하는 음식'],1,'문제의 원인을 파악할 수 있는 관련 자료가 필요해요.'],
+ ['쓰레기를 줄이기 위한 방법은?',['일회용품 많이 쓰기','공원에 버리기','분리배출과 재사용 실천하기'],2,'쓰레기 발생을 줄이고 자원을 재사용하면 환경을 보호해요.'],
+ ['우리 마을에 여름철 폭염이 심해졌어요. 어떤 시설이 도움이 될까요?',['나무 그늘과 쉼터','더 많은 아스팔트','높은 담장만 만들기'],0,'나무와 쉼터는 더위를 피하는 데 도움이 돼요.'],
+ ['하천 정화 활동을 계획할 때 주의할 점은?',['위험한 곳에 혼자 들어가기','안전한 장소를 고르고 어른과 함께하기','아무 도구 없이 물에 들어가기'],1,'환경 보호 활동에도 안전과 협력이 필요해요.'],
+ ['지역 문제를 해결한 뒤 해야 할 일은?',['결과를 잊기','다른 문제만 보기','변화가 있었는지 다시 살펴보기'],2,'해결 결과를 확인하고 필요하면 계획을 보완해요.']
+ ],
+ g2:[
+ ['지역 특산물을 알리는 방법으로 알맞은 것은?',['생산지와 특징을 담은 안내 만들기','다른 지역 물건을 우리 특산물이라고 하기','특징을 숨기기'],0,'지역의 실제 특징을 정확하게 전달해요.'],
+ ['지역 축제를 홍보할 때 필요한 것은?',['장소와 날짜를 빼기','축제의 내용과 이용 방법을 알려 주기','사진만 무작위로 올리기'],1,'방문자에게 필요한 정보를 분명하게 안내해요.'],
+ ['우리 마을의 역사적인 장소를 보존하려면?',['낙서하기','쓰레기 두기','사람들에게 가치를 알리고 깨끗이 관리하기'],2,'지역 문화유산의 의미를 알고 보호하는 태도가 중요해요.'],
+ ['지역의 자연을 활용한 관광을 계획할 때 무엇을 고려할까요?',['자연을 보호하며 안전하게 즐길 방법','관광객 수만 늘리기','아무 제한 없이 쓰레기 버리기'],0,'지역의 자연환경을 보존하며 관광하는 방법을 생각해요.'],
+ ['지역 특산물에 대해 정확한 정보를 얻으려면?',['추측하기','생산자에게 묻거나 공공 자료 확인하기','다른 지역 광고만 읽기'],1,'직접 조사하고 믿을 만한 자료를 확인해요.'],
+ ['지역 홍보 포스터에 담을 가장 알맞은 내용은?',['상관없는 유명인 사진','확인되지 않은 과장','지역의 특징, 장소, 체험 정보'],2,'지역의 구체적인 매력을 정확히 전달하는 홍보가 좋아요.']
+ ],
+ g3:[
+ ['학교 주변에 차가 많이 다녀요. 해결하려면?',['어린이 보호구역과 안전 시설을 제안하기','차도로 뛰어나가기','모두 무시하기'],0,'교통 문제는 안전 시설과 주민의 실천으로 해결해요.'],
+ ['마을 놀이터가 너무 낡았어요. 누구에게 알리면 좋을까요?',['아무 관련 없는 사람에게만','주민 회의나 담당 기관에 의견 내기','인터넷에 소문만 퍼뜨리기'],1,'지역 문제를 담당하는 기관과 주민이 협력해요.'],
+ ['공원 반려동물 배설물이 문제예요. 좋은 방법은?',['모든 반려동물을 미워하기','그냥 피하기','배설물 수거 규칙 안내와 실천'],2,'서로 배려하는 규칙과 실천으로 공동 공간을 관리해요.'],
+ ['버스 정류장에 벤치가 부족해요. 어떤 자료를 모으면 좋을까요?',['이용자 수와 불편 사례','무작위 숫자','다른 나라 날씨'],0,'문제의 실제 상황을 보여 주는 자료가 필요해요.'],
+ ['주민들이 함께 공원을 청소했어요. 어떤 의미가 있나요?',['개인만 좋으라고 한 일','공동 문제 해결에 참여한 일','주민의 의견을 무시한 일'],1,'지역 주민이 직접 참여하면 공동체를 발전시킬 수 있어요.'],
+ ['지역 문제 해결 방안을 고를 때 고려할 것은?',['가장 비싼 방법만','아무 근거 없이 정하기','실현 가능성과 주민에게 미치는 영향'],2,'해결 방법의 효과와 실현 가능성을 함께 판단해요.']
+ ],
+ d1:[
+ ['농촌과 도시에서 생활 모습이 다른 이유는?',['자연환경과 인구·산업의 차이','사람의 가치가 달라서','모두 같은 환경이어서'],0,'지역 환경과 산업에 따라 다양한 생활 모습이 나타나요.'],
+ ['도시에서 지하철을 이용하면 어떤 장점이 있나요?',['바다에서 물고기를 잡기','많은 사람이 이동하기 편리함','농작물을 직접 키우기'],1,'도시에서는 인구가 많아 대중교통이 발달했어요.'],
+ ['산간 지역에서 찾기 쉬운 자연환경은?',['큰 백화점','고속도로만','산과 계곡'],2,'산과 계곡은 자연적으로 만들어진 환경이에요.'],
+ ['바닷가 지역에서 흔히 볼 수 있는 생산 활동은?',['어업과 수산물 가공','고층 사무실만','광산만'],0,'지역의 자연환경은 사람들의 생산 활동과 관련 있어요.'],
+ ['농촌에서 들과 논이 발달하는 것은 무엇과 관련 있나요?',['모든 곳에 똑같은 시설','농업에 이용할 수 있는 땅','도시의 지하철'],1,'넓은 농경지와 자연환경은 농업과 관련 있어요.'],
+ ['지역마다 교통수단이 다른 이유는?',['무조건 한 가지여야 해서','모두 같은 지형이라서','지형과 이동하는 사람의 수, 생활 필요가 달라서'],2,'지역의 지형과 생활 필요에 따라 교통이 달라져요.']
+ ],
+ d2:[
+ ['사람이 만든 환경에 해당하는 것은?',['다리','산','바다'],0,'다리는 사람들이 생활에 필요하여 만든 인문환경이에요.'],
+ ['강을 이용해 물을 공급하는 시설은?',['산봉우리','상수도 시설','모래사장'],1,'상수도는 사람들에게 물을 공급하는 생활 기반시설이에요.'],
+ ['자연환경을 이용하는 바람직한 방법은?',['숲의 모든 나무 없애기','하천 오염시키기','환경을 보존하며 필요한 만큼 이용하기'],2,'자연과 사람의 생활이 조화를 이루어야 해요.'],
+ ['우리 마을의 자연환경은 어떻게 찾을까요?',['지도와 현장 조사로 산, 강 등을 확인하기','아파트 이름만 세기','사람의 이름만 조사하기'],0,'지도와 현장 조사를 통해 지역 환경의 특징을 알 수 있어요.'],
+ ['사람들이 사용하는 하수는 어디로 보내야 할까요?',['하천에 그대로 흘려보내기','하수처리 시설에서 처리하기','공원에 버리기'],1,'생활 하수는 처리 시설을 거쳐 수질 오염을 줄여요.'],
+ ['도시에서 공원을 조성하는 까닭은?',['가까운 가게를 모두 없애려고','차만 많이 다니게 하려고','주민에게 휴식과 녹지 공간을 제공하려고'],2,'공원은 도시 주민의 쉼터이며 녹지 환경을 개선해요.']
+ ],
+ d3:[
+ ['주택이 많아지면 함께 필요한 시설은?',['도로와 상하수도, 학교 등','아무것도 필요 없음','높은 담장만'],0,'주택과 함께 주민이 생활하는 데 필요한 기반시설이 필요해요.'],
+ ['새 도로를 건설할 장소를 정할 때 살펴볼 것은?',['도로 색깔만','주민의 이동과 자연환경에 미치는 영향','길 이름만'],1,'교통 편의와 환경에 미치는 영향을 함께 고려해요.'],
+ ['다른 지역의 생활 모습을 존중하는 태도는?',['우리 지역만 좋다고 하기','다른 지역을 놀리기','환경과 생활의 차이를 이해하기'],2,'지역마다 서로 다른 환경과 생활 모습을 존중해요.'],
+ ['주민이 늘어나 병원이 부족해졌어요. 어떻게 해결할까요?',['필요한 의료 시설의 위치와 수요 조사','아픈 사람을 무시하기','공원만 늘리기'],0,'주민의 필요에 맞추어 시설을 확충해야 해요.'],
+ ['도시의 쓰레기 문제가 심해지면 어떤 시설이 도움이 될까요?',['주택만 추가하기','자원순환과 쓰레기 처리 시설','새 도로만 짓기'],1,'쓰레기를 줄이고 처리할 시설과 주민의 실천이 필요해요.'],
+ ['지역을 개발할 때 주민의 생활과 자연환경을 함께 고려해야 하는 이유는?',['환경만 없애려고','주민을 힘들게 하려고','지속적으로 살기 좋은 지역을 만들기 위해'],2,'지속 가능한 지역 발전은 생활 편의와 환경 보전을 함께 생각해요.']
+ ]
+};
+const previousQuest=quest;
+function currentQuestion(n){
+ let list=questions[n.id]||[],index=(s.day-1)%(list.length+1),v=index?list[index-1]:[n.q,n.a,n.correct,n.why];
+ let shift=(Math.floor((s.day-1)/(list.length+1))+(s.day-1)%3)%3;
+ let answers=v[1].slice(shift).concat(v[1].slice(0,shift));return {q:v[0],a:answers,c:(v[2]-shift+3)%3,why:v[3]};
+}
+quest=function(n){
+ let fruit=villages[scene].fruit,stamp=s.dailyQuests[n.id],id=s.day;if(stamp===id){modal('<h2>'+n.emoji+' '+n.name+'</h2><p>오늘의 부탁을 도와줘서 고마워! 내일 아침에 새로운 부탁을 준비할게.</p><div class="daytag">✔ '+s.day+'일 퀘스트 완료</div>');row(button('일자리 알아보기',()=>openJobs(scene)),button('돌아가기',close,true));return}
+ let v=currentQuestion(n);modal('<h2>'+n.emoji+' '+n.name+'</h2><div class="daytag">📅 '+id+'일 마을 의뢰</div><p>'+v.q+'</p><div class="tag">정답 보상 '+fruits[fruit].icon+' × '+(id>=3?4:3)+'</div><div id="choices"></div><div id="feedback" aria-live="polite"></div>');let answered=false;
+ v.a.forEach((ans,i)=>{let b=document.createElement('button');b.className='choice';b.textContent=ans;b.onclick=()=>{if(answered)return;if(i!==v.c){b.classList.add('bad');b.disabled=true;$('feedback').innerHTML='<p>한 번 더 생각해 볼까요? 주민에게 가장 좋은 해결 방법을 찾아봐요.</p>';return}answered=true;b.classList.add('good');let nfruit=id>=3?4:3;s.fruit[fruit]+=nfruit;s.done[n.id]=true;s.dailyQuests[n.id]=id;s.questTotal++;update();$('feedback').innerHTML='<p>정답! '+v.why+'</p><p>'+fruits[fruit].icon+' '+nfruit+'개 받았어요!</p>';document.querySelectorAll('.choice').forEach(e=>e.disabled=true);row(button('보상 받고 돌아가기',()=>{close();toast('오늘의 의뢰 해결! 내일 새 의뢰가 와요.')}))};$('choices').append(b)});row(button('나중에',close,true));
+};
+const JOBS={
+ farm:[['sort','농산물 선별','상품이 될 당근을 골라 상자에 담아요.','🥕',18],['eggs','달걀 수거','달걀만 찾아 수거해 주세요.','🥚',22],['water','온실 관리','물방울을 찾아 작물에 물을 줘요.','💧',26],['load','시장 출하','농산물이 담긴 상자를 찾아 옮겨 주세요.','📦',32]],
+ civic:[['paper','주민센터 도우미','회의 안내문을 모아 주세요.','📄',20],['mail','마을 우편 배달','편지를 모아 주민에게 전달해요.','✉️',25],['library','도서관 정리','흩어진 책을 찾아 책장으로 보내요.','📚',30],['repair','시설 정비 도우미','정비가 필요한 공구를 찾아요.','🔧',35]],
+ green:[['clean','하천 정화 활동','쓰레기 봉투를 모아 처리해요.','🗑️',22],['harvest','특산물 포장','복숭아를 찾아 포장해요.','🍑',26],['plant','공원 가꾸기','새싹을 골라 심어 주세요.','🌱',31],['sign','축제 준비','안내 표지판을 찾아 설치해요.','🪧',36]],
+ city:[['parcel','물류 창고','상자를 모아 분류해요.','📦',24],['market','시장 진열','포도를 골라 진열해 주세요.','🍇',27],['hospital','보건소 도우미','구급함을 찾아 정리해요.','🩹',32],['recycle','재활용 센터','재활용품을 찾아 분리해요.','♻️',38]]
+};
+function jobsAvailable(where){let list=JOBS[where]||JOBS.farm,offset=(s.day-1)%list.length,n=Math.min(4,2+Math.floor((s.day-1)/2)),bonus=Math.min(12,Math.floor((s.day-1)/2)*2);return list.slice(offset).concat(list.slice(0,offset)).slice(0,n).map(j=>[...j.slice(0,4),j[4]+bonus])}
+function openJobs(where='farm'){
+ if(!JOBS[where])where='farm';let list=jobsAvailable(where);
+ modal('<h2>📋 '+(where==='farm'?'농장':villages[where].name)+' 일자리 게시판</h2><div class="daytag">'+s.day+'일 · '+list.filter(j=>s.dailyJobs[where+':'+j[0]]===s.day).length+'/'+list.length+'개 완료</div><p>일자리를 골라 실제 작업을 하면 골드를 받을 수 있어요. 다음 날 새로운 일자리가 열립니다.</p>');
+ for(let [id,title,desc,ico,pay]of list){
+  let k=where+':'+id,done=s.dailyJobs[k]===s.day,d=document.createElement('div');d.className='workcard';d.innerHTML='<b>'+ico+' '+title+'</b><p>'+desc+'　🪙 '+pay+' 골드</p>';
+  let b=button(done?'오늘 완료':'일 시작',()=>startJob(where,[id,title,desc,ico,pay]));b.disabled=done;d.append(b);$('dialog').append(d)
+ }
+ if(list.length<4){let p=document.createElement('p');p.textContent='일자리는 매일 바뀌며 3일·5일에 한 번에 맡을 수 있는 일이 늘어나요.';$('dialog').append(p)}
+ row(button('돌아가기',close,true));
+}
+function startJob(where,j){
+ const [id,title,desc,ico,pay]=j,k=where+':'+id,day=s.day;
+ if(s.dailyJobs[k]===day){openJobs(where);return}
+ let needed=4+Math.min(2,Math.floor((day-1)/2)),icons=[ico,ico,ico,ico,ico,ico].slice(0,needed),other=['🍎','🍐','🪵','🪨','🌿','🌸','🍅','🐚','🧺','🧤','🧱'].filter(i=>i!==ico);
+ while(icons.length<12)icons.push(other[Math.floor(Math.random()*other.length)]);
+ for(let i=icons.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[icons[i],icons[j]]=[icons[j],icons[i]]}
+ modal('<h2>'+ico+' '+title+'</h2><p>'+desc+' <b>'+ico+'만</b> 선택하세요.</p><div id="jobProgress" class="jobprogress">0 / '+needed+'개</div><div id="workgrid" class="workgrid"></div><div id="jobFeedback" aria-live="polite"></div>');
+ let count=0,finished=false;
+ icons.forEach((icon,i)=>{let b=document.createElement('button');b.textContent=icon;b.setAttribute('aria-label',icon===ico?'찾을 물건 '+icon:icon);b.onclick=()=>{if(finished||b.disabled)return;if(icon!==ico){b.style.background='#f2d5c3';$('jobFeedback').textContent='이 물건은 아니에요. '+ico+'를 찾아보세요!';return}b.disabled=true;b.classList.add('done');count++;$('jobProgress').textContent=count+' / '+needed+'개';$('jobFeedback').textContent='좋아요!';if(count===needed){finished=true;if(s.day===day&&s.dailyJobs[k]!==day){s.dailyJobs[k]=day;s.coins+=pay;s.totalJobs++;update();$('jobFeedback').innerHTML='<p>작업 완료! '+pay+' 골드를 벌었어요.</p>';row(button('급여 받고 돌아가기',()=>{openJobs(where)}))}else{$('jobFeedback').textContent='오늘의 일자리가 끝났어요. 새 일자리를 확인하세요.'}}};$('workgrid').append(b)});
+ row(button('일 그만두기',()=>openJobs(where),true));
+}
+$('farmJob').onclick=()=>openJobs('farm');
+function farmExpand(){
+ let n=s.farmLevel,now=FARM_LEVELS[n],next=FARM_LEVELS[n+1];
+ if(!next){modal('<h2>🌾 넓은 농장</h2><p>이미 농지를 최대 '+(now.cols*now.rows)+'칸까지 확장했어요.</p>');row(button('확인',close));return}
+ modal('<h2>🚜 농지 매입</h2><p>밭 '+now.cols*now.rows+'칸 → '+next.cols*next.rows+'칸으로 넓힙니다. 기존 농작물과 직원은 그대로 유지돼요.</p><div class="tag">🪙 '+next.cost+' 골드 · 보유 '+s.coins+' 골드</div>');
+ let b=button('농지 구매',()=>{if(s.coins<next.cost)return;s.coins-=next.cost;s.farmLevel++;while(s.plots.length<next.cols*next.rows)s.plots.push(null);update();close();toast('농지가 '+s.plots.length+'칸으로 확장됐어요!')});b.disabled=s.coins<next.cost;row(b,button('취소',close,true))
+}
+$('farmBuy').onclick=farmExpand;
+const STAFF_NAMES=['초롱','보리','밤비','달래','모아','토토'];
+const STAFF_ROLE=['물 주기','물 주기와 수확','파종·물 주기·수확'];
+function staffDialog(){
+ modal('<h2>🧑‍🌾 농장 직원</h2><p>직원은 일정 시간마다 밭을 관리합니다. 고용할 때 비용이 들고 다음 날부터 매일 임금을 지급해요.</p><div class="tag">고용 인원 '+s.staff.length+'/6명 · 보유 '+s.coins+'G</div>');
+ s.staff.forEach((emp,i)=>{let d=document.createElement('div');d.className='shoprow';d.innerHTML='<span><b>🧑‍🌾 '+emp.name+' · '+STAFF_ROLE[emp.grade]+'</b>하루 '+STAFF_WAGES[emp.grade]+'G · '+(emp.paid?'근무 중':'임금 미납')+'</span>';let b=button(emp.paid?'퇴직':'임금 지급',()=>{if(emp.paid){s.staff.splice(i,1);update();staffDialog()}else{let w=STAFF_WAGES[emp.grade];if(s.coins<w)return;s.coins-=w;emp.paid=true;emp.next=Date.now()+3000;update();staffDialog()}},true);b.disabled=!emp.paid&&s.coins<STAFF_WAGES[emp.grade];d.append(b);$('dialog').append(d)});
+ for(let grade=0;grade<3;grade++){let d=document.createElement('div');d.className='shoprow';d.innerHTML='<span><b>'+['농장 보조','숙련 작업자','농장 관리인'][grade]+'</b>'+STAFF_ROLE[grade]+' · 고용 '+STAFF_COST[grade]+'G · 임금 '+STAFF_WAGES[grade]+'G/일</span>';let b=button('고용',()=>{if(s.coins<STAFF_COST[grade]||s.staff.length>=6)return;s.coins-=STAFF_COST[grade];let name=STAFF_NAMES.find(n=>!s.staff.some(e=>e.name===n))||'직원';s.staff.push({name,grade,paid:true,next:Date.now()+5000,plot:-1});update();staffDialog();toast(name+' 직원이 함께 일해요!')});b.disabled=s.coins<STAFF_COST[grade]||s.staff.length>=6;d.append(b);$('dialog').append(d)}
+ row(button('농장 돌아가기',close,true));
+}
+$('farmStaff').onclick=staffDialog;
+function staffWork(){
+ let now=Date.now(),changed=false;
+ s.staff.forEach(emp=>{if(!emp.paid||now<(emp.next||0))return;emp.next=now+6500+emp.grade*800;
+ let [i,action]=[-1,'대기'];
+ if(emp.grade>=1){i=s.plots.findIndex(p=>p?.ready&&now>=p.ready);if(i>=0){let p=s.plots[i];s.harvest[p.type]+=2;s.totalHarvest+=2;s.staffHarvest+=2;s.plots[i]=null;action='수확';changed=true}}
+ if(i<0){i=s.plots.findIndex(p=>p&&!p.ready);if(i>=0){s.plots[i].ready=now+crops[s.plots[i].type].seconds*1000;action='물 주기';changed=true}}
+ if(i<0&&emp.grade===2){let type=Object.keys(crops).find(k=>s.seed[k]>0);i=s.plots.findIndex(p=>!p);if(type&&i>=0){s.seed[type]--;s.plots[i]={type,ready:null};action='씨앗 심기';changed=true}else i=-1}
+ emp.plot=i;emp.action=action;
+ });
+ if(changed){update();if(scene==='farm')toast('🧑‍🌾 직원이 농장 일을 했어요.')}else save();
+}
+const oldLifeUpdate=update;
+update=function(){
+ oldLifeUpdate();clockHud();let farm=scene==='farm';document.querySelector('.game').classList.toggle('farmmode',farm);$('farmstrip').classList.toggle('visible',farm);
+ let panel=$('farmmanager'),isVillage=['civic','green','city'].includes(scene);panel.classList.toggle('visible',farm||isVillage);
+ if(farm){
+  let n=s.plots.length,planted=s.plots.filter(Boolean).length,workers=s.staff.filter(e=>e.paid).length,sig=JSON.stringify([scene,n,planted,workers,s.staff.length,s.staffHarvest,s.day,s.totalJobs,s.coins]);
+  $('farmSummary').textContent='농지 '+n+'칸 · 직원 '+workers+'명';
+  if(sig!==lifePanelSignature){lifePanelSignature=sig;panel.innerHTML='<h2>🌾 농장 관리실</h2><div class="statusgrid"><div>농지<strong>'+n+'/30칸</strong></div><div>심은 작물<strong>'+planted+'개</strong></div><div>직원<strong>'+workers+'/'+s.staff.length+'명 근무</strong></div><div>직원 수확<strong>'+s.staffHarvest+'개</strong></div></div><p>직원은 임금을 지급해야 일을 해요. 농지를 넓혀 더 많은 작물을 키우고 수확해 보세요.</p><button class="btn alt" id="managerWork">📋 일자리 게시판</button><button class="btn alt" id="managerStaff">🧑‍🌾 직원 관리</button>';if(s.staff.length){let d=document.createElement('p');d.textContent='다음 날 임금: '+s.staff.reduce((v,e)=>v+STAFF_WAGES[e.grade],0)+' 골드';panel.append(d)}$('managerWork').onclick=()=>openJobs('farm');$('managerStaff').onclick=staffDialog}
+ }else if(isVillage){
+  let q=npcs[scene].filter(e=>s.dailyQuests[e.id]===s.day).length,j=jobsAvailable(scene),done=j.filter(e=>s.dailyJobs[scene+':'+e[0]]===s.day).length,sig=JSON.stringify([scene,q,done,s.day]);
+  if(sig!==lifePanelSignature){lifePanelSignature=sig;panel.innerHTML='<h2>📅 '+s.day+'일 마을 의뢰</h2><div class="statusgrid"><div>주민 퀘스트<strong>'+q+'/3</strong></div><div>아르바이트<strong>'+done+'/'+j.length+'</strong></div></div><p>내일 새로운 문제와 일거리가 열려요. 주민이나 일자리 게시판을 찾아보세요.</p><button class="btn" id="villageJobs">📋 마을 일자리</button>';$('villageJobs').onclick=()=>openJobs(scene)}
+ }else lifePanelSignature='';
+ let g=$('tip');if(s.totalHarvest>=6&&new Set(Object.keys(s.done).map(k=>k[0])).size>=3&&s.sold>0)g.textContent='기본 탐험 완료! 내일 새 퀘스트와 일자리를 만나고, 농장과 도시를 넓혀 보세요.';
+};
+const oldLifeTravel=travel;
+travel=function(to){lifePanelSignature='';oldLifeTravel(to)}
+const prevStaffPerson=person;
+person=function(x,y,emoji,name,isPlayer=false,done=false){if(!isPlayer&&npcs[scene]){let n=npcs[scene].find(a=>a.name===name);if(n)done=s.dailyQuests[n.id]===s.day}prevStaffPerson(x,y,emoji,name,isPlayer,done)};
+function farmLayout(){
+ let level=FARM_LEVELS[s.farmLevel],x=280,y=330,width=386,height=257,gap=8,w=(width-gap*(level.cols-1))/level.cols,h=(height-gap*(level.rows-1))/level.rows;
+ return {x,y,width,height,w,h,cols:level.cols,rows:level.rows,gap,cell(i){return{x:x+(i%level.cols)*(w+gap)+w/2,y:y+Math.floor(i/level.cols)*(h+gap)+h/2,w,h}}}
+}
+const preLifeSpots=spots;
+spots=function(){
+ if(scene==='farm'){
+  let a=[{x:142,y:242,r:57,name:'햇빛 상점',run:shop},{x:360,y:242,r:57,name:'우리집',run:()=>travel('home')},{x:567,y:242,r:57,name:'농장 사무소',run:staffDialog},{x:766,y:242,r:55,name:'마을 지도',run:worldMap},{x:140,y:365,r:46,name:'일자리 게시판',run:()=>openJobs('farm')},{x:766,y:365,r:43,name:'농지 매입',run:farmExpand}];
+  let g=farmLayout();for(let i=0;i<s.plots.length;i++){let p=g.cell(i);a.push({x:p.x,y:p.y,r:Math.min(p.w,p.h)/2+2,name:'밭 '+(i+1),run:()=>plot(i),plot:i})}return a
+ }
+ let a=preLifeSpots();if(['civic','green','city'].includes(scene))a.push({x:112,y:555,r:48,name:'일자리 게시판',run:()=>openJobs(scene)});return a
+};
+function drawNotice(x,y,label){
+ oval(x,y+12,34,7,'#58784f55');round(x-29,y-25,58,39,5,'#966c47');round(x-25,y-21,50,30,4,'#f9dd9b');line(x-24,y+10,x-24,y+28,4,'#7d6546');line(x+24,y+10,x+24,y+28,4,'#7d6546');text('📋',x,y-8,22);round(x-62,y+30,124,23,10,'#fff8e5');text(label,x,y+42,14);
+}
+function fence(x,y,w,h){for(let i=0;i<5;i++){let px=x+i*w/4;round(px-4,y-14,8,h+14,3,'#a17b50');round(px-2,y-13,4,h+12,2,'#c7a16a')}round(x-7,y+1,w+14,6,3,'#b58d5b');round(x-7,y+15,w+14,6,3,'#c4a170')}
+function farmBuilding(x,y,w,roof,label){
+ house(x,y,w,99,roof,label);let tip=y-99/2-56;oval(x+w/2+6,y+49,w*.26,10,'#59774b40');
+ round(x-12,y+47,24,7,3,'#a28b68');
+}
+function gardenPatch(x,y,w,h){
+ round(x,y,w,h,15,'#7d9b61');round(x+4,y+4,w-8,h-8,11,'#b9ca84');
+ for(let i=0;i<7;i++){let a=x+12+(i%4)*(w-24)/3,b=y+15+Math.floor(i/4)*(h-25);flower(a,b,['#f2a8a3','#fff3a6','#ece6bd'][i%3]);}
+}
+function drawFarmPond(x,y){oval(x,y,99,54,'#719a7a');oval(x,y-4,93,48,'#91c6c3');oval(x,y-5,85,42,'#9dd2d1');for(let i=0;i<9;i++){let a=x-66+i*16,b=y+Math.sin(i*2)*16;line(a-8,b,a+8,b,2,'#c4e7db90')}for(let i=0;i<4;i++){let a=x-55+i*35,b=y+30+i%2*7;oval(a,b,10,5,'#6fa57c');oval(a+2,b-3,3,3,'#f9e4af')}}
+function drawPlot(i,g){let cell=g.cell(i),x=cell.x,y=cell.y,w=cell.w,h=cell.h,p=s.plots[i];
+ oval(x,y+3,w*.48,h*.51,'#57744c24');round(x-w/2,y-h/2,w,h,9,'#9c754c');round(x-w/2+3,y-h/2+3,w-6,h-6,6,p?.ready?'#87674a':'#b58a60');for(let j=0;j<3;j++)line(x-w*.39,y-h*.32+j*h*.27,x+w*.39,y-h*.32+j*h*.27,1.7,'#71584445');
+ if(p){let ripe=p.ready&&Date.now()>=p.ready,left=p.ready?Math.max(0,Math.ceil((p.ready-Date.now())/1000)):0,size=Math.min(30,h*.54);for(let j=0;j<3;j++){let a=x+(j-1)*Math.min(w*.23,17);text(ripe?crops[p.type].icon:'🌱',a,y-3+Math.sin(j)*3,size)}text(ripe?'수확!':p.ready?left+'초':'물 주기',x,y+h*.34,Math.min(13,h*.22+2),'#fdf3d5',800)}
+ else{text('+',x,y-2,Math.min(22,h*.44),'#f0d8a9');if(h>60)text('심기',x,y+16,11,'#f3deb3')}
+}
+function farmWorker(emp,i,g){
+ let t=performance.now()/1000,idx=emp.plot>=0?emp.plot:i%s.plots.length,c=g.cell(idx),x=emp.paid?c.x+Math.sin(t*.63+i)*12:552+i*13,y=emp.paid?c.y-c.h*.46+Math.cos(t*.7+i)*4:267;
+ let color=['#668baf','#bc795f','#8f9b58'][emp.grade];oval(x,y+11,11,4,'#416b483d');round(x-6,y-6,12,18,5,color);oval(x,y-7,8,8,'#f0cda0');oval(x,y-13,11,3.5,'#b78f54');round(x-7,y-18,14,7,3,'#d9b46f');line(x-3,y+11,x-4+Math.sin(t*5+i)*2,y+15,3,'#6c5947');line(x+3,y+11,x+4-Math.sin(t*5+i)*2,y+15,3,'#6c5947');round(x-20,y+17,40,13,5,'#f7f2dce9');text(emp.name,x,y+24,10,'#3e5c46');if(emp.paid&&emp.action&&emp.action!=='대기'){round(x-18,y-32,36,13,6,'#f0f5dce8');text(emp.action,x,y-25,9,'#506f4e')}
+}
+function farmScene(){
+ const now=performance.now()/1000,g=farmLayout();
+ let grd=ctx.createLinearGradient(0,0,0,H);grd.addColorStop(0,'#b5d2a1');grd.addColorStop(1,'#96ba7d');ctx.fillStyle=grd;ctx.fillRect(0,0,W,H);
+ for(let i=0;i<300;i++){let x=hash(i,1)*W,y=hash(i,2)*H,alpha=hash(i,3);if(alpha>.9)flower(x,y,['#f5dfad','#f0b4a7','#fbf7d5'][i%3]);else {oval(x,y,1.5,3,'#7bac6955');oval(x+3,y-1,1,2,'#6d9b5f55')}}
+ // central gravel lanes, layered shadows, wood fences and planted orchard
+ path(90,280,810,280,72);path(235,277,235,608,48);path(700,280,700,608,48);path(235,610,700,610,48);
+ for(let i=0;i<140;i++){let x=250+hash(i,23)*440,y=590+hash(i,24)*35;oval(x,y,hash(i,25)*2+1,1,'#c0ae8055')}
+ for(let i=0;i<9;i++){tree(35+i*105,60,.83,i%3===0);tree(40+i*105,648,.70,i%3===1)}
+ for(let i=0;i<4;i++){tree(20,165+i*122,.80,i%2===0);tree(878,165+i*122,.80,i%2===0)}
+ farmBuilding(142,183,146,'#bd7655','햇빛 농장 상점');farmBuilding(360,183,150,'#839d79','우리집');farmBuilding(567,183,147,'#7595a4','농장 사무소');farmBuilding(766,183,130,'#b7a365','마을 입구');
+ gardenPatch(44,293,105,36);gardenPatch(749,294,107,35);drawNotice(140,351,'📋 일자리');drawNotice(767,351,'농지 매입');
+ // Livestock enclosure and shed decorative details
+ round(43,405,174,162,18,'#8da36a');round(49,411,162,150,14,'#b6c987');fence(54,420,153,13);fence(54,537,153,14);for(let i=0;i<3;i++){let x=82+i*47,y=475+Math.sin(now*.4+i)*5;oval(x,y+14,17,6,'#678e5c48');text(i===2?'🐑':'🐔',x,y,31)}
+ drawFarmPond(790,505);
+ round(g.x-10,g.y-10,g.width+20,g.height+20,16,'#8d704a');round(g.x-5,g.y-5,g.width+10,g.height+10,12,'#d3b383');for(let i=0;i<s.plots.length;i++)drawPlot(i,g);
+ fence(g.x-5,303,g.width+10,12);
+ for(let i=0;i<s.staff.length;i++)farmWorker(s.staff[i],i,g);
+ person(player.x,player.y,'','',true);
+ if(target){ctx.strokeStyle='#fffbea';ctx.lineWidth=3;ctx.beginPath();ctx.arc(target.x,target.y,11,0,Math.PI*2);ctx.stroke()}
+ round(14,12,166,46,13,'#faf8e7e8');text(s.day+'일 · '+farmWeather(),97,25,16,'#3f6a4c');text('농지 '+s.plots.length+'칸  ·  직원 '+s.staff.length+'명',97,46,12,'#5d765b');
+}
+const lastLifePaint=paint;
+paint=function(){
+ if(scene==='farm')farmScene();else {lastLifePaint();if(['civic','green','city'].includes(scene))drawNotice(112,540,'일자리')}
+ let t=hour(),night=t>=20||t<5,dusk=t>=17&&t<20||t>=5&&t<6;
+ if(night||dusk){ctx.save();ctx.fillStyle=night?'#25395866':'#e08a4f30';ctx.fillRect(0,0,W,H);if(night&&scene==='farm'){for(let x of [142,360,567,766]){let glow=ctx.createRadialGradient(x,225,1,x,225,70);glow.addColorStop(0,'#ffda785f');glow.addColorStop(1,'#ffdc7800');ctx.fillStyle=glow;ctx.fillRect(x-70,155,140,140);oval(x,245,4,4,'#ffde8c')}}ctx.restore()}
+};
+const lifeInterval=setInterval(()=>{
+ let now=Date.now();if(document.hidden){lastLifeTick=now;return}let elapsed=Math.min(2000,Math.max(0,now-lastLifeTick));lastLifeTick=now;
+ s.dayProgress+=elapsed;if(s.dayProgress>=DAY_MS)nextDay(false);else clockHud();
+ if(++lifeTickCount%3===0){staffWork();save()}
+},1000);
+
+/* Walk-to-work requests complement sorting minigames. */
+let activeRoute=null;
+const routeJobs=new Set(['eggs','load','mail','repair','clean','sign','parcel','hospital']);
+const oldStartJob=startJob;
+function routeLocations(where,id){
+ if(where==='farm')return [{x:115,y:470,label:'닭장'},{x:182,y:520,label:'목장'},{x:142,y:242,label:'상점'}];
+ return [{x:185,y:285,label:'마을 왼쪽 시설'},{x:720,y:285,label:'마을 오른쪽 시설'},{x:450,y:285,label:'마을 중앙 시설'}];
+}
+startJob=function(where,j){
+ if(!routeJobs.has(j[0])){oldStartJob(where,j);return}
+ let [id,title,desc,ico,pay]=j,key=where+':'+id;if(s.dailyJobs[key]===s.day){openJobs(where);return}
+ if(activeRoute&&activeRoute.key===key&&activeRoute.day===s.day){close();toast('표시된 장소를 눌러 남은 작업을 완료하세요.');return}
+ modal('<h2>'+ico+' '+title+'</h2><p>지도에 표시되는 3개 작업 장소까지 캐릭터를 이동시키세요. 차례로 도착하면 '+pay+' 골드를 받아요.</p><div class="tag">직접 이동하는 아르바이트 · 0/3</div>');
+ row(button('일 시작',()=>{activeRoute={where,key,title,ico,pay,day:s.day,index:0,points:routeLocations(where,id)};if(scene!==where)travel(where);else close();toast('지도에서 '+activeRoute.points[0].label+' 표시를 찾아 이동하세요!')}),button('돌아가기',()=>openJobs(where),true));
+};
+const routeSpots=spots;
+spots=function(){
+ let all=routeSpots();if(activeRoute&&activeRoute.day===s.day&&scene===activeRoute.where){
+  let p=activeRoute.points[activeRoute.index];if(p)all.unshift({...p,r:39,name:'업무 장소',run:()=>{
+   if(!activeRoute||activeRoute.day!==s.day)return;activeRoute.index++;if(activeRoute.index===activeRoute.points.length){let r=activeRoute;activeRoute=null;if(s.dailyJobs[r.key]!==s.day){s.dailyJobs[r.key]=s.day;s.totalJobs++;s.coins+=r.pay;update();toast('✨ 작업 완료! 급여 '+r.pay+' 골드 획득!')}}else toast('업무 진행 '+activeRoute.index+'/3 · 다음 '+activeRoute.points[activeRoute.index].label+'로 이동!')
+  }});
+ }return all
+};
+const paintBeforeRoute=paint;
+paint=function(){
+ paintBeforeRoute();if(!activeRoute||activeRoute.day!==s.day||activeRoute.where!==scene)return;
+ let p=activeRoute.points[activeRoute.index],t=performance.now()/1000;if(!p)return;let x=p.x,y=p.y;
+ ctx.strokeStyle='#fff5a6';ctx.lineWidth=4;ctx.beginPath();ctx.ellipse(x,y+14,26+Math.sin(t*4)*4,13+Math.sin(t*4)*2,0,0,Math.PI*2);ctx.stroke();
+ round(x-49,y-63,98,28,12,'#ffe69c');text(activeRoute.ico+' '+p.label,x,y-49,13,'#5b6942');poly([[x-7,y-36],[x+7,y-36],[x,y-25]],'#ffe69c');round(15,80,193,38,12,'#fff6d9ef');text(activeRoute.title+' · '+activeRoute.index+'/3',111,99,14,'#45684f')
+};
+const beforeNextDay=nextDay;nextDay=function(manual=false){activeRoute=null;beforeNextDay(manual)};
 
 update();requestAnimationFrame(frame);if(!localStorage.getItem('starlight-intro')){try{localStorage.setItem('starlight-intro','1')}catch{};$('help').click()}
 </script></body></html>
