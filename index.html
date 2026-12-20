@@ -16,7 +16,7 @@
 <body>
 <main class="shell">
 <header class="top"><div class="brand"><div class="emblem">🌱</div><div><h1>별빛마을 탐험대</h1><small>사회 탐험가의 작은 농장</small></div></div><div class="hud"><div class="pill timepill" id="timepill"><strong id="dayView">1일</strong><small id="clockView">☀️ 08:00</small></div><div class="pill">🪙 <strong id="coin">0</strong> 골드</div><div class="pill">🧺 열매 <strong id="fruitCount">0</strong></div><div class="pill">⭐ 레벨 <strong id="level">1</strong></div><button class="pill" id="help">?</button></div></header>
-<nav class="modebar" aria-label="게임 모드"><button data-mode="farm">🌾 농장</button><button data-mode="map">🧭 마을 탐험</button><button data-mode="town">🏗️ 마을 건설</button><button data-mode="home">🏡 집 꾸미기</button></nav><section class="game"><div class="mapbar"><div class="location" id="location">🏡 나의 농장</div><button class="action" id="mapBtn">🗺️ 마을 지도</button></div><div id="farmstrip" class="farmstrip"><button class="primary" id="farmBuy">농지 확장</button><button id="farmStaff">직원 관리</button><button class="order-alert" id="staffOrders">씨앗 승인</button><button id="staffAutoSell">자동 판매 꺼짐</button><button id="farmJob">아르바이트</button><button id="farmSleep">하루 쉬기</button><span class="summary" id="farmSummary"></span></div><canvas id="world" width="900" height="650" tabindex="0" aria-label="캐릭터가 이동할 수 있는 농장과 마을 지도"></canvas><div id="toast" class="toast" role="status"></div><div class="bottommap"><span>지도나 건물을 눌러 이동해요</span><div class="dpad"><button class="up" data-dir="up">▲</button><button class="left" data-dir="left">◀</button><button class="down" data-dir="down">▼</button><button class="right" data-dir="right">▶</button></div><button class="btn alt" id="backFarm">🏡 농장</button><button class="btn" id="interact">대화 / 행동</button></div><div id="citydock" class="citydock"><div class="dockhead"><b id="docktitle">건설 도구</b><div class="mini"><button id="expandBtn">토지 확장</button><button id="removeBtn">철거 / 이동</button></div></div><div class="catalog" id="catalog"></div><p class="hint" id="buildHint"></p></div></section>
+<nav class="modebar" aria-label="게임 모드"><button data-mode="farm">🌾 농장</button><button data-mode="map">🧭 마을 탐험</button><button data-mode="town">🏗️ 마을 건설</button><button data-mode="home">🏡 집 꾸미기</button></nav><section class="game"><div class="mapbar"><div class="location" id="location">🏡 나의 농장</div><button class="action" id="mapBtn">🗺️ 마을 지도</button></div><div id="farmstrip" class="farmstrip"><button class="primary" id="farmBuy">농지 확장</button><button id="farmStaff">직원 관리</button><button class="order-alert" id="staffOrders">자동 구매 켜짐</button><button id="staffAutoSell">자동 판매 켜짐</button><button id="farmJob">아르바이트</button><button id="farmSleep">하루 쉬기</button><span class="summary" id="farmSummary"></span></div><canvas id="world" width="900" height="650" tabindex="0" aria-label="캐릭터가 이동할 수 있는 농장과 마을 지도"></canvas><div id="toast" class="toast" role="status"></div><div class="bottommap"><span>지도나 건물을 눌러 이동해요</span><div class="dpad"><button class="up" data-dir="up">▲</button><button class="left" data-dir="left">◀</button><button class="down" data-dir="down">▼</button><button class="right" data-dir="right">▶</button></div><button class="btn alt" id="backFarm">🏡 농장</button><button class="btn" id="interact">대화 / 행동</button></div><div id="citydock" class="citydock"><div class="dockhead"><b id="docktitle">건설 도구</b><div class="mini"><button id="expandBtn">토지 확장</button><button id="removeBtn">철거 / 이동</button></div></div><div class="catalog" id="catalog"></div><p class="hint" id="buildHint"></p></div></section>
 <aside class="side"><div class="card farmmanager" id="farmmanager"></div><div class="card citypanel" id="citypanel"></div><div class="card" id="goalCard"><div class="foot"><h2>📒 탐험 수첩</h2><span class="tag">4학년 2학기</span></div><div class="quest"><i id="q1">○</i><div><b>마을 탐험</b><small id="goal1">3곳에서 주민 퀘스트 해결</small></div></div><div class="quest"><i id="q2">○</i><div><b>열매 판매</b><small id="goal2">열매를 판매해 씨앗 자금 마련</small></div></div><div class="quest"><i id="q3">○</i><div><b>농장을 성장시키기</b><small id="goal3">농작물 6개 수확</small></div></div><div class="meter"><div id="progress" style="width:0"></div></div><p class="help" id="tip">먼저 지도에서 마을을 선택해 주민을 만나 보세요!</p></div><div class="card"><h2>🎒 가방</h2><div class="bag" id="bag"></div></div><div class="card"><h2>🚏 이동하기</h2><div class="nav"><button data-scene="farm">🏡 농장</button><button data-scene="civic">🏛️ 자치마을</button><button data-scene="green">🌳 푸른마을</button><button data-scene="city">🏙️ 도시마을</button></div><p class="help">PC는 방향키 또는 WASD, 모바일은 지도 터치 또는 방향 버튼을 사용하세요.</p></div><div class="card foot"><small>진행 상황은 이 기기에 저장</small><button class="linklike" id="reset">새 게임</button></div></aside>
 </main><div id="overlay" class="overlay" role="dialog" aria-modal="true"><div class="dialog" id="dialog"></div></div>
 <script>
@@ -810,13 +810,13 @@ const STAFF_TITLES=['농장 견습생','숙련 농부','농장 반장'];
 function staffCycle(g){return Math.ceil(STAFF_SPEED[g]/1000)+Math.ceil(STAFF_WALK[g]/1000)}
 function staffSpeedLabel(g){let sec=staffCycle(g);return '약 '+sec+'초/작업 · '+(60/sec).toFixed(1)+'회/분'}
 function staffPayLabel(g){return STAFF_WAGES[g]+'G/일 · '+(STAFF_WAGES[g]*30)+'G/30일'}
-function staffCompare(){return '<div class="staff-compare"><h3>직급별 임금·작업 효율</h3><table><thead><tr><th scope="col">직급</th><th scope="col">급여</th><th scope="col">작업 속도</th></tr></thead><tbody>'+STAFF_TITLES.map((name,g)=>'<tr><th scope="row">'+name+'</th><td><strong>'+STAFF_WAGES[g]+'G/일</strong><small>'+STAFF_WAGES[g]*30+'G/30일</small></td><td><strong>약 '+staffCycle(g)+'초/회</strong><small>'+(60/staffCycle(g)).toFixed(1)+'회/분 · '+(staffCycle(0)/staffCycle(g)).toFixed(1)+'배</small><div class="effbar"><i style="width:'+100*staffCycle(2)/staffCycle(g)+'%"></i></div></td></tr>').join('')+'</tbody></table><p>씨앗이 승인되고 물 주기·수확할 밭이 있을 때의 연속 작업 기준입니다. 실제로는 작물 성장과 이동 대기 때문에 달라질 수 있어요.</p></div>'}
+function staffCompare(){return '<div class="staff-compare"><h3>직급별 임금·작업 효율</h3><table><thead><tr><th scope="col">직급</th><th scope="col">급여</th><th scope="col">작업 속도</th></tr></thead><tbody>'+STAFF_TITLES.map((name,g)=>'<tr><th scope="row">'+name+'</th><td><strong>'+STAFF_WAGES[g]+'G/일</strong><small>'+STAFF_WAGES[g]*30+'G/30일</small></td><td><strong>약 '+staffCycle(g)+'초/회</strong><small>'+(60/staffCycle(g)).toFixed(1)+'회/분 · '+(staffCycle(0)/staffCycle(g)).toFixed(1)+'배</small><div class="effbar"><i style="width:'+100*staffCycle(2)/staffCycle(g)+'%"></i></div></td></tr>').join('')+'</tbody></table><p>씨앗이 준비되고 물 주기·수확할 밭이 있을 때의 연속 작업 기준입니다. 실제로는 작물 성장과 이동 대기 때문에 달라질 수 있어요.</p></div>'}
 const STAFF_COLORS=['#518b9e','#bf7851','#698b5b'];
 let staffUIKey='',farmRequestTimer=0,lastStaffNotice=0,staffPositions=new Map();
 const lifeInitStaff=initCity;
 initCity=function(){
  lifeInitStaff();
- if(typeof s.autoSellFarm!=='boolean')s.autoSellFarm=false;
+ if(s.farmAutomationVersion!==2){s.farmAutomationVersion=2;s.autoBuyFarm=true;s.autoSellFarm=true;s.seedRequest=null;s.nextSeedRequest=0}if(typeof s.autoBuyFarm!=='boolean')s.autoBuyFarm=true;if(typeof s.autoSellFarm!=='boolean')s.autoSellFarm=true;
  if(!s.seedOrder||typeof s.seedOrder!=='object')s.seedOrder=null;
  if(!s.seedRequest||typeof s.seedRequest!=='object')s.seedRequest=null;
  if(!Number.isFinite(s.nextSeedRequest))s.nextSeedRequest=0;
@@ -828,11 +828,16 @@ initCity();
 function countEmpty(){return s.plots.filter(p=>!p).length}
 function activeStaff(){return s.staff.filter(e=>e.paid)}
 function makeSeedRequest(force=false){
- if(!activeStaff().length||s.seedOrder?.remaining>0||s.seedRequest||countEmpty()===0)return false;
+ if(!s.autoBuyFarm||!activeStaff().length||s.seedOrder?.remaining>0||countEmpty()===0)return false;
  if(!force&&Date.now()<s.nextSeedRequest)return false;
- let qty=Math.min(countEmpty(),Math.max(1,activeStaff().reduce((v,e)=>v+1+e.grade,0)),9);
- s.seedRequest={qty,maxQty:qty,created:Date.now()};save();
- if(scene==='farm'&&Date.now()-lastStaffNotice>7000){lastStaffNotice=Date.now();toast('🧑‍🌾 직원이 씨앗 구매·파종 승인을 요청했어요!')}
+ const qty=Math.min(countEmpty(),Math.max(1,activeStaff().reduce((v,e)=>v+1+e.grade,0)),9);
+ const reserve=s.staff.reduce((v,e)=>v+STAFF_WAGES[e.grade],0);
+ const budget=Math.max(0,s.coins-reserve);
+ let options=Object.entries(crops).map(([type,c])=>{let avail=s.seed[type]||0,have=Math.min(avail,qty),buy=Math.min(qty-have,Math.floor(budget/c.cost));return{type,c,have,buy,n:have+buy,cost:buy*c.cost,rate:(c.value*2-c.cost)/c.seconds}});
+ options=options.filter(p=>p.n>0).sort((a,b)=>Number(b.have>0)-Number(a.have>0)||b.n-a.n||b.rate-a.rate);
+ if(!options.length){s.nextSeedRequest=Date.now()+5000;return false}
+ let p=options[0];s.coins-=p.cost;s.seed[p.type]-=p.have;s.seedSpent+=p.cost;s.seedOrder={type:p.type,remaining:p.n,approved:p.n,cost:p.cost,day:s.day,automatic:true};s.seedRequest=null;s.nextSeedRequest=0;save();
+ if(scene==='farm'&&Date.now()-lastStaffNotice>7000){lastStaffNotice=Date.now();toast('🧑‍🌾 직원이 '+p.c.label+' 씨앗 '+p.n+'개를 준비했어요'+(p.cost?' · 구매 -'+p.cost+'G':' · 보유 씨앗 사용'))}
  return true;
 }
 function requestOptions(){
@@ -849,25 +854,20 @@ function cancelSeedOrder(){
  let o=s.seedOrder;if(o&&o.remaining>0){s.seed[o.type]+=o.remaining;s.seedOrder=null;s.nextSeedRequest=Date.now()+30000;update();toast('남은 씨앗을 가방으로 돌려놓았어요.')}
 }
 function seedOrderDialog(){
- makeSeedRequest(true);
- if(!activeStaff().length){modal('<h2>🧺 씨앗 주문 승인</h2><p>일할 직원이 없어요. 직원을 고용하면 빈 밭을 살펴보고 직접 주문을 제안합니다.</p>');row(button('직원 관리',staffDialog),button('닫기',close,true));return}
- if(s.seedOrder?.remaining>0){let c=crops[s.seedOrder.type];modal('<h2>🧺 직원이 파종 중</h2><p>'+c.icon+' '+c.label+' 씨앗 '+s.seedOrder.remaining+'개가 직원에게 전달되었어요. 추가로 씨앗을 사려면 새 주문이 올라올 때까지 기다리세요.</p><div class="tag">승인 수량 '+s.seedOrder.approved+'개 · 남은 씨앗 '+s.seedOrder.remaining+'개</div>');row(button('계속 맡기기',close),button('남은 씨앗 가방으로',()=>{cancelSeedOrder();close()},true));return}
- if(!s.seedRequest||countEmpty()===0){modal('<h2>🧺 씨앗 주문 승인</h2><p>현재 빈 농지가 없거나 직원이 작업 중이에요. 빈 밭이 생기면 직원이 새 주문을 올립니다.</p>');row(button('닫기',close));return}
- modal('<h2>🧑‍🌾 직원의 파종 요청</h2><p>“사장님, 밭이 비었어요! 어떤 씨앗을 가져와 심을까요?”</p><div class="tag">빈 밭 '+countEmpty()+'칸 · 보유 '+s.coins+' 골드</div><p>가방의 씨앗을 먼저 쓰고, 모자란 만큼만 골드를 사용해 구입합니다. 승인한 수량만 자동 파종돼요.</p>');
- let n=s.seedRequest;let minus=button('− 1개',()=>{if(n.qty>1){n.qty--;save();seedOrderDialog()}},true),plus=button('+ 1개',()=>{if(n.qty<Math.min(n.maxQty||n.qty,countEmpty())){n.qty++;save();seedOrderDialog()}},true);minus.disabled=n.qty<=1;plus.disabled=n.qty>=Math.min(n.maxQty||n.qty,countEmpty());row(minus,plus);for(let p of requestOptions()){let d=document.createElement('div');d.className='seedorderrow';d.innerHTML='<span><b>'+p.c.icon+' '+p.c.label+' '+p.qty+'개 심기</b><p>가방 '+p.have+'개 + 구매 '+p.buy+'개<br>예상 비용 '+p.cost+' 골드</p></span>';let b=button(s.coins>=p.cost?'승인':'골드 부족',()=>{if(approveSeed(p.type))close()});b.disabled=s.coins<p.cost||!p.qty;d.append(b);$('dialog').append(d)}
- row(button('나중에 요청',()=>{s.seedRequest=null;s.nextSeedRequest=Date.now()+25000;update();close()},true),button('닫기',close,true));
+ modal('<h2>🌱 자동 농장 설정</h2><div class="tag">자동 구매 '+(s.autoBuyFarm?'켜짐':'꺼짐')+' · 자동 판매 '+(s.autoSellFarm?'켜짐':'꺼짐')+'</div><p>직원은 가방에 있는 씨앗을 먼저 사용하고, 부족하면 골드로 직접 구매해 심습니다. 급여에 필요한 골드는 남겨둡니다.</p><p>수확한 작물은 자동 판매를 켜면 즉시 골드로 바뀝니다.</p>'+(s.seedOrder?.remaining?'<div class="statuschip">'+crops[s.seedOrder.type].icon+' 파종할 씨앗 '+s.seedOrder.remaining+'개</div>':''));
+ row(button(s.autoBuyFarm?'자동 구매 끄기':'자동 구매 켜기',()=>{s.autoBuyFarm=!s.autoBuyFarm;if(s.autoBuyFarm){s.nextSeedRequest=0;makeSeedRequest(true)}update();seedOrderDialog()}),button(s.autoSellFarm?'자동 판매 끄기':'자동 판매 켜기',()=>{s.autoSellFarm=!s.autoSellFarm;update();seedOrderDialog()}),button('닫기',close,true))
 }
-$('staffOrders').onclick=seedOrderDialog;
+$('staffOrders').onclick=()=>{s.autoBuyFarm=!s.autoBuyFarm;if(s.autoBuyFarm){s.nextSeedRequest=0;makeSeedRequest(true)}update();toast(s.autoBuyFarm?'직원이 씨앗을 자동으로 구매합니다.':'자동 구매를 중지했어요. 이미 준비한 씨앗은 계속 심습니다.')};
 $('staffAutoSell').onclick=()=>{s.autoSellFarm=!s.autoSellFarm;update();toast(s.autoSellFarm?'직원이 수확한 작물을 바로 판매합니다.':'수확물을 가방에 보관합니다.')};
 const oldStaffDlg=staffDialog;
 staffDialog=function(){
- makeSeedRequest();modal('<h2>🧑‍🌾 농장 직원 관리</h2><p>모든 직원이 빈 밭 점검 → 씨앗 승인 요청 → 파종 → 물 주기 → 수확을 자동으로 처리해요. 숙련도가 높을수록 작업 속도가 빨라져요.</p><div class="tag">직원 '+s.staff.length+'/6명 · 보유 '+s.coins+'G</div>');
+ makeSeedRequest();modal('<h2>🧑‍🌾 농장 직원 관리</h2><p>모든 직원이 빈 밭 점검 → 씨앗 자동 구매 → 파종 → 물 주기 → 수확 → 판매를 자동으로 처리해요. 숙련도가 높을수록 작업 속도가 빨라져요.</p><div class="tag">직원 '+s.staff.length+'/6명 · 보유 '+s.coins+'G</div>');
  let comp=document.createElement('div');comp.innerHTML=staffCompare();$('dialog').append(comp);
  for(let i=0;i<s.staff.length;i++){let e=s.staff[i],d=document.createElement('div');d.className='shoprow';d.innerHTML='<span><b>🧑‍🌾 '+e.name+' · '+STAFF_TITLES[e.grade]+'</b>'+staffPayLabel(e.grade)+'<br>'+staffSpeedLabel(e.grade)+' · '+(e.paid?(e.work?e.work.label:'업무 대기'):'임금 미납')+'</span>';
- let b=button(e.paid?'퇴직':'임금 지급',()=>{if(e.paid){modal('<h2>'+e.name+' 직원 퇴직</h2><p>진행하던 작업은 중지됩니다. 승인한 씨앗은 남아 있어요.</p>');row(button('퇴직시키기',()=>{s.staff.splice(i,1);staffPositions.delete(e.name);update();staffDialog()}),button('취소',staffDialog,true))}else if(s.coins>=STAFF_WAGES[e.grade]){s.coins-=STAFF_WAGES[e.grade];e.paid=true;e.next=Date.now()+1000;update();staffDialog()}},true);b.disabled=!e.paid&&s.coins<STAFF_WAGES[e.grade];d.append(b);$('dialog').append(d)
+ let b=button(e.paid?'퇴직':'임금 지급',()=>{if(e.paid){modal('<h2>'+e.name+' 직원 퇴직</h2><p>진행하던 작업은 중지됩니다. 구매해 둔 씨앗은 남아 있어요.</p>');row(button('퇴직시키기',()=>{s.staff.splice(i,1);staffPositions.delete(e.name);update();staffDialog()}),button('취소',staffDialog,true))}else if(s.coins>=STAFF_WAGES[e.grade]){s.coins-=STAFF_WAGES[e.grade];e.paid=true;e.next=Date.now()+1000;update();staffDialog()}},true);b.disabled=!e.paid&&s.coins<STAFF_WAGES[e.grade];d.append(b);$('dialog').append(d)
  }
  for(let grade=0;grade<3;grade++){let d=document.createElement('div');d.className='shoprow';d.innerHTML='<span><b>'+STAFF_TITLES[grade]+'</b>자동 파종·물 주기·수확<br>고용 '+STAFF_COST[grade]+'G · '+staffPayLabel(grade)+'<br>'+staffSpeedLabel(grade)+'</span>';let b=button('고용',()=>{if(s.staff.length>=6||s.coins<STAFF_COST[grade])return;s.coins-=STAFF_COST[grade];let name=STAFF_NAMES.find(n=>!s.staff.some(e=>e.name===n))||'직원';s.staff.push({name,grade,paid:true,next:Date.now()+600,plot:-1,work:null,action:'농장 점검'});makeSeedRequest(true);update();staffDialog();toast(name+' 직원이 자동으로 농장을 관리해요!')});b.disabled=s.staff.length>=6||s.coins<STAFF_COST[grade];d.append(b);$('dialog').append(d)}
- row(button('씨앗 승인 확인',seedOrderDialog),button('농장으로 돌아가기',close,true));
+ row(button('자동 농장 설정',seedOrderDialog),button('농장으로 돌아가기',close,true));
 };
 $('farmStaff').onclick=staffDialog;
 function endStaffTask(e,now){
@@ -875,7 +875,7 @@ function endStaffTask(e,now){
  if(w.kind==='plant'&&!p&&s.seedOrder?.remaining>0&&s.seedOrder.type===w.type){s.plots[i]={type:w.type,ready:null};s.seedOrder.remaining--;if(s.seedOrder.remaining===0){s.seedOrder=null;s.nextSeedRequest=Date.now()+1000}worked=true}
  if(w.kind==='water'&&p&&!p.ready){p.ready=now+crops[p.type].seconds*1000;worked=true}
  if(w.kind==='harvest'&&p?.ready&&p.ready<=now){let type=p.type;s.totalHarvest+=2;s.staffHarvest+=2;if(s.autoSellFarm){let value=crops[type].value*2;s.coins+=value;s.autoSales+=value}else s.harvest[type]+=2;s.plots[i]=null;worked=true}
- e.action=worked?w.label+' 완료':'다음 밭 점검';e.plot=i;e.work=null;e.next=now+STAFF_SPEED[e.grade];
+ e.action=worked?(w.kind==='harvest'&&s.autoSellFarm?'수확·판매 완료':w.label+' 완료'):'다음 밭 점검';e.plot=i;e.work=null;e.next=now+STAFF_SPEED[e.grade];
  return worked;
 }
 staffWork=function(){
@@ -887,7 +887,7 @@ staffWork=function(){
   let i=s.plots.findIndex((p,i)=>!reserved.has(i)&&p?.ready&&p.ready<=now),kind='harvest',label='수확';
   if(i<0){i=s.plots.findIndex((p,i)=>!reserved.has(i)&&p&&!p.ready);kind='water';label='물 주기'}
   if(i<0&&s.seedOrder&&s.seedOrder.remaining>s.staff.filter(a=>a.work?.kind==='plant').length){i=s.plots.findIndex((p,i)=>!reserved.has(i)&&!p);kind='plant';label='씨앗 심기'}
-  if(i<0){e.action=countEmpty()>0?'씨앗 승인 대기':'작물 성장 대기';e.next=now+1600;continue}
+  if(i<0){e.action=countEmpty()>0?(s.autoBuyFarm?'씨앗·골드 확인 중':'자동 구매 꺼짐'):'작물 성장 대기';e.next=now+1600;continue}
   let prior=Number.isFinite(e.plot)?e.plot:-1;e.work={kind,label,plot:i,from:prior,type:kind==='plant'?s.seedOrder.type:null,start:now,finish:now+STAFF_WALK[e.grade]};e.action=label+' 하러 이동';e.plot=i;reserved.add(i);changed=true;
  }
  if(!s.seedOrder&&makeSeedRequest())changed=true;
@@ -898,14 +898,14 @@ const previousStaffUpdate=update;
 update=function(){previousStaffUpdate();refreshStaffUI()};
 function refreshStaffUI(){
  if(scene!=='farm'){staffUIKey='';return}
- let paid=activeStaff().length;let order=$('staffOrders'),sale=$('staffAutoSell');order.classList.toggle('pending',!!s.seedRequest);order.textContent=s.seedRequest?'🔔 씨앗 승인 요청':s.seedOrder?.remaining?'파종 진행 '+s.seedOrder.remaining+'개':'씨앗 승인';sale.classList.toggle('auto-on',s.autoSellFarm);sale.textContent='자동 판매 '+(s.autoSellFarm?'켜짐':'꺼짐');
- const panel=$('farmmanager');let sig=JSON.stringify([s.coins,s.staff.map(e=>[e.name,e.grade,e.paid,e.action,e.work?.kind]),s.seedRequest,s.seedOrder,s.autoSellFarm,s.autoSales,s.plots.filter(Boolean).length,s.plots.length,s.staffHarvest,s.day]);
+ let paid=activeStaff().length;let order=$('staffOrders'),sale=$('staffAutoSell');order.classList.toggle('auto-on',s.autoBuyFarm);order.classList.remove('pending');order.textContent='자동 구매 '+(s.autoBuyFarm?'켜짐':'꺼짐');sale.classList.toggle('auto-on',s.autoSellFarm);sale.textContent='자동 판매 '+(s.autoSellFarm?'켜짐':'꺼짐');
+ const panel=$('farmmanager');let sig=JSON.stringify([s.coins,s.staff.map(e=>[e.name,e.grade,e.paid,e.action,e.work?.kind]),s.seedRequest,s.seedOrder,s.autoBuyFarm,s.autoSellFarm,s.autoSales,s.plots.filter(Boolean).length,s.plots.length,s.staffHarvest,s.day]);
  if(staffUIKey===sig&&$('staffControl')&&panel.querySelector('#staffControl'))return;staffUIKey=sig;
  panel.innerHTML='<h2>🌾 농장 운영실</h2><div class="statusgrid"><div>농지<strong>'+s.plots.length+'/30칸</strong></div><div>재배 중<strong>'+s.plots.filter(Boolean).length+'칸</strong></div><div>직원<strong>'+paid+'/'+s.staff.length+'명 근무</strong></div><div>직원 수확<strong>'+s.staffHarvest+'개</strong></div></div><div id="staffControl"></div>';
  if(s.seedRequest)panel.innerHTML+='<div class="staffreq"><b>🔔 직원 씨앗 승인 요청</b><p>빈 밭 '+Math.min(s.seedRequest.qty,countEmpty())+'칸에 심을 씨앗을 가져오고 싶어요.</p><button class="btn" id="panelOrder">요청 확인하기</button></div>';
- else if(s.seedOrder?.remaining)panel.innerHTML+='<div class="worker-line">'+crops[s.seedOrder.type].icon+' 승인한 씨앗 '+s.seedOrder.remaining+'/'+s.seedOrder.approved+'개 파종 대기</div>';
+ else if(s.seedOrder?.remaining)panel.innerHTML+='<div class="worker-line">'+crops[s.seedOrder.type].icon+' 준비한 씨앗 '+s.seedOrder.remaining+'/'+s.seedOrder.approved+'개 파종 대기</div>';
  for(let e of s.staff)panel.innerHTML+='<div class="staff-state"><span class="avatar">🧑‍🌾</span><b class="worker-name">'+e.name+' <small>'+STAFF_TITLES[e.grade]+'<br>'+STAFF_WAGES[e.grade]+'G/일 · '+staffCycle(e.grade)+'초/회</small></b><em class="state-detail">'+(e.paid?(e.work?e.work.label+' 중':e.action||'대기'):'임금 미납')+'</em></div>';
- panel.innerHTML+='<div class="statuschip">자동 판매 '+(s.autoSellFarm?'켜짐 · 자동 수익 '+s.autoSales+'G':'꺼짐 · 수확물을 가방에 저장')+'</div><p class="daily-pay">일일 임금 '+s.staff.reduce((v,e)=>v+STAFF_WAGES[e.grade],0)+'G · 씨앗 구매는 매번 승인 필요</p><button class="btn alt" id="panelStaff">직원 관리</button><button class="btn alt" id="panelJobs">일자리 게시판</button>';
+ panel.innerHTML+='<div class="statuschip">자동 판매 '+(s.autoSellFarm?'켜짐 · 자동 수익 '+s.autoSales+'G':'꺼짐 · 수확물을 가방에 저장')+'</div><p class="daily-pay">일일 임금 '+s.staff.reduce((v,e)=>v+STAFF_WAGES[e.grade],0)+'G · 자동 구매 시 하루 임금만큼 골드를 남겨요.</p><button class="btn alt" id="panelStaff">직원 관리</button><button class="btn alt" id="panelJobs">일자리 게시판</button>';
  if($('panelOrder'))$('panelOrder').onclick=seedOrderDialog;$('panelStaff').onclick=staffDialog;$('panelJobs').onclick=()=>openJobs('farm');
 }
 const beforeStaffDay=nextDay;
