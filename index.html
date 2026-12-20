@@ -3,19 +3,22 @@
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"><title>별빛마을 탐험대</title>
 <style>
 :root{--ink:#364839;--cream:#fffbed;--green:#467b55;--shadow:0 5px 0 #40594020;--line:#d9e5cb}*{box-sizing:border-box}body{margin:0;background:#e7efda;color:var(--ink);font-family:system-ui,'Malgun Gothic',sans-serif;font-weight:650}button{font:inherit;cursor:pointer;border:0;color:inherit;touch-action:manipulation}button:disabled{opacity:.45;cursor:not-allowed}button:focus-visible{outline:3px solid #e6b448;outline-offset:3px}.shell{max-width:1280px;margin:auto;padding:14px;display:grid;grid-template-columns:1fr 275px;gap:14px}.top{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;gap:10px;align-items:center}.brand .emblem{background:#f5c85c;border:3px solid white;border-radius:18px;padding:10px;font-size:27px;box-shadow:var(--shadow)}h1{font-size:clamp(20px,3vw,30px);margin:0;letter-spacing:-1.5px}small{font-size:13px;color:#62795a}.hud{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end}.pill{background:var(--cream);border:2px solid white;padding:9px 13px;border-radius:20px;box-shadow:var(--shadow);white-space:nowrap}.game{position:relative;background:#b9d78b;border:5px solid #fffbed;border-radius:24px;overflow:hidden;box-shadow:0 7px 0 #75965a3d;min-width:0}.mapbar{position:absolute;z-index:3;top:12px;left:12px;right:12px;display:flex;align-items:center;justify-content:space-between;pointer-events:none}.mapbar>*{pointer-events:auto}.location{border-radius:16px;background:#fffbedee;padding:9px 14px;font-size:16px;box-shadow:var(--shadow)}.action{border-radius:16px;background:#fffbed;padding:10px 14px;box-shadow:var(--shadow)}canvas{width:100%;height:auto;display:block;aspect-ratio:900/650;cursor:crosshair;touch-action:none;outline:none}.bottommap{background:#fffbed;display:flex;align-items:center;justify-content:space-between;padding:10px 12px;gap:6px;flex-wrap:wrap}.bottommap span{font-size:13px}.btn{background:#4c855b;color:white;padding:11px 16px;border-radius:14px;box-shadow:0 3px 0 #305c3b;transition:transform .1s}.btn:active{transform:translateY(2px);box-shadow:none}.btn.alt{color:var(--ink);background:#f2e8ce;box-shadow:0 3px 0 #d3c49d}.side{display:flex;flex-direction:column;gap:12px}.card{border:3px solid #fffbed;background:#f8f7e5;border-radius:20px;padding:14px;box-shadow:var(--shadow)}.card h2{font-size:17px;margin:0 0 10px}.quest{margin:9px 0;display:flex;align-items:flex-start;gap:8px;font-size:14px}.quest i{font-style:normal;font-size:18px}.quest b{display:block}.quest small{display:block;color:#6d7863}.meter{height:12px;background:#dbe5c8;border-radius:8px;overflow:hidden;margin:10px 0}.meter div{height:100%;background:linear-gradient(90deg,#71af6a,#a9cf71);transition:width .2s}.bag{display:grid;grid-template-columns:1fr 1fr;gap:7px}.item{padding:8px;border:1px solid #e1e7d1;border-radius:11px;background:white;font-size:14px;display:flex;justify-content:space-between;gap:4px}.nav{display:grid;grid-template-columns:1fr 1fr;gap:7px}.nav button{background:#fff;color:#425d42;border:2px solid #e0e8d0;border-radius:13px;padding:10px 3px;font-size:13px}.nav button:hover{background:#ebf3d4}.overlay{position:fixed;inset:0;z-index:20;background:#1e382c82;display:none;align-items:center;justify-content:center;padding:16px;backdrop-filter:blur(3px)}.overlay.open{display:flex}.dialog{width:min(100%,470px);max-height:90dvh;overflow:auto;background:var(--cream);border:5px solid white;padding:20px;border-radius:26px;box-shadow:0 15px 0 #27432d55}.dialog h2{margin:0 0 8px;font-size:23px;letter-spacing:-.5px}.dialog p{line-height:1.6;font-weight:550;margin:10px 0}.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}.choice{width:100%;text-align:left;background:#fff;border:2px solid #dfebd6;border-radius:15px;padding:12px;margin:5px 0;font-weight:650}.choice:hover{border-color:#87b174}.choice.good{background:#e1f3c8}.choice.bad{background:#fae3d8}.shoprow{display:flex;align-items:center;justify-content:space-between;gap:10px;border-bottom:1px dashed #d8ddc4;padding:10px 0}.shoprow span{font-size:14px}.shoprow b{display:block;font-size:16px}.shoprow button{flex-shrink:0}.toast{position:absolute;z-index:5;bottom:66px;left:50%;transform:translateX(-50%);background:#2f5039;color:white;border-radius:14px;padding:12px 17px;text-align:center;display:none;max-width:90%;width:max-content;font-size:14px;pointer-events:none}.toast.show{display:block;animation:pop .2s ease-out}@keyframes pop{from{opacity:0;transform:translate(-50%,9px)}to{opacity:1;transform:translate(-50%,0)}}.dpad{display:none;grid-template-columns:repeat(3,37px);grid-template-rows:repeat(2,37px);gap:4px}.dpad button{background:#dae8c7;border-radius:10px;font-size:18px}.dpad .up{grid-column:2}.dpad .left{grid-column:1;grid-row:2}.dpad .down{grid-column:2;grid-row:2}.dpad .right{grid-column:3;grid-row:2}.tag{border-radius:10px;padding:5px 8px;background:#f1d88f;color:#755b30;font-size:12px}.help{font-size:13px;line-height:1.5;color:#6e7963}.foot{display:flex;justify-content:space-between;align-items:center;gap:8px}.linklike{background:transparent;color:#567050;text-decoration:underline;padding:5px;font-size:12px}.win{background:#fff0b2;border-color:#fef9e1}.label{font-size:12px}@media(max-width:850px){.shell{grid-template-columns:1fr;padding:8px;gap:9px}.top{flex-wrap:wrap}.hud{justify-content:flex-start}.side{display:grid;grid-template-columns:1fr 1fr}.card:first-child{grid-column:1/-1}.card{padding:11px}.game{border-width:3px}.dpad{display:grid}.bottommap{padding:7px}.bottommap span{max-width:130px}.pill{padding:7px 10px}.location{font-size:12px;padding:7px 9px}.mapbar{top:7px;left:7px;right:7px}.action{font-size:12px;padding:8px}.toast{bottom:100px}}
+</style>
+<style>
+:root{--ink:#263e39;--green:#3f806a;--cream:#fffaf0;--line:#d8e4d2}body{background:radial-gradient(ellipse at 50% 0,#f5f7dc,#dce9d7 60%,#c5dcc7);font-weight:600}.shell{max-width:1440px;grid-template-columns:minmax(0,1fr) 300px;gap:16px;padding:18px}.top{padding:5px 0}.brand .emblem{background:#ecce74;border:2px solid #faf8e9;box-shadow:0 5px 0 #a5834b44;border-radius:20px}.hud .pill{box-shadow:0 2px 8px #395b3c18;border:1px solid white}.game{background:#c0d8a6;border:4px solid #fdf9e9;box-shadow:0 11px 22px #3d5d3940;border-radius:28px}.card{border:1px solid #fff;border-radius:20px;background:#fdfbf0;box-shadow:0 5px 15px #3d5d3918}.card h2{font-size:16px}.modebar{grid-column:1/-1;display:flex;gap:8px;padding:6px;background:#fbfaec;border-radius:17px;box-shadow:0 3px 9px #4f684522}.modebar button{padding:11px 8px;flex:1;border-radius:12px;background:transparent;color:#547068;font-size:14px}.modebar button.active{background:#3d8066;color:white;box-shadow:0 2px 4px #34584030}.modebar button:active{transform:scale(.97)}.citydock{display:none;background:#fffaf0;border-top:2px solid #efead7;padding:10px 12px 12px}.citydock.visible{display:block}.dockhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:9px}.dockhead b{font-size:14px}.dockhead button{border-radius:10px;background:#e6edda;padding:7px 9px;font-size:12px}.catalog{display:flex;gap:7px;overflow-x:auto;padding:3px 2px 7px;scrollbar-width:thin}.catalog button{flex:0 0 92px;min-height:76px;border-radius:13px;background:#f4f1e1;border:2px solid #e4e4ce;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:12px}.catalog button.active{border-color:#3d8066;background:#e5f0d8}.catalog button .ico{font-size:23px;line-height:1.2}.catalog button small{font-size:11px;color:#856431}.citypanel{display:none}.citypanel.visible{display:block}.citystat{display:grid;grid-template-columns:1fr 1fr;gap:8px}.citystat div{border-radius:12px;background:#edf1e2;padding:10px 9px;font-size:12px}.citystat strong{display:block;font-size:21px;color:#3e7256;line-height:1.4}.service{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:10px 0;font-size:12px}.service .meter{flex:1;margin:0;height:7px}.service strong{min-width:56px;text-align:right}.citypanel .btn{width:100%;margin-top:9px;padding:9px 11px;font-size:13px}.citypanel p{font-size:12px;line-height:1.55;color:#667960}.citypanel h3{font-size:14px;margin:12px 0 5px}.citypanel .badge{background:#f4e0a2;color:#795d32;border-radius:10px;padding:7px;font-size:12px}.roomstatus{background:#edf1df;padding:10px;border-radius:12px;margin:10px 0;font-size:13px}.roomstatus b{font-size:18px}.roomstatus span{display:block;color:#667960;font-size:12px;margin-top:4px}.modebar button:focus-visible,.catalog button:focus-visible{outline:3px solid #e5ae49}.citydock .hint{font-size:12px;color:#557060;line-height:1.4;margin:0}.dockhead .mini{display:flex;gap:6px}.side .card:first-child{grid-column:auto}@media(max-width:850px){.shell{grid-template-columns:1fr;padding:8px;gap:9px}.modebar{gap:3px}.modebar button{font-size:12px;padding:9px 3px}.side{grid-template-columns:1fr 1fr}.citypanel{grid-column:1/-1}.side .card:first-child{grid-column:1/-1}.dockhead b{font-size:12px}.catalog button{flex-basis:81px;min-height:70px}.catalog button .ico{font-size:20px}.citydock{padding:8px}.dockhead .mini button{font-size:11px;padding:6px}.game{border-width:3px}.citypanel.visible{display:block}}@media(max-width:430px){.side{grid-template-columns:1fr}.side .card{grid-column:1/-1}.modebar button{white-space:nowrap}.bottommap span{max-width:110px}}
 </style></head>
 <body>
 <main class="shell">
 <header class="top"><div class="brand"><div class="emblem">🌱</div><div><h1>별빛마을 탐험대</h1><small>사회 탐험가의 작은 농장</small></div></div><div class="hud"><div class="pill">🪙 <strong id="coin">0</strong> 골드</div><div class="pill">🧺 열매 <strong id="fruitCount">0</strong></div><div class="pill">⭐ 레벨 <strong id="level">1</strong></div><button class="pill" id="help">?</button></div></header>
-<section class="game"><div class="mapbar"><div class="location" id="location">🏡 나의 농장</div><button class="action" id="mapBtn">🗺️ 마을 지도</button></div><canvas id="world" width="900" height="650" tabindex="0" aria-label="캐릭터가 이동할 수 있는 농장과 마을 지도"></canvas><div id="toast" class="toast" role="status"></div><div class="bottommap"><span>지도나 건물을 눌러 이동해요</span><div class="dpad"><button class="up" data-dir="up">▲</button><button class="left" data-dir="left">◀</button><button class="down" data-dir="down">▼</button><button class="right" data-dir="right">▶</button></div><button class="btn alt" id="backFarm">🏡 농장</button><button class="btn" id="interact">대화 / 행동</button></div></section>
-<aside class="side"><div class="card" id="goalCard"><div class="foot"><h2>📒 탐험 수첩</h2><span class="tag">4학년 2학기</span></div><div class="quest"><i id="q1">○</i><div><b>마을 탐험</b><small id="goal1">3곳에서 주민 퀘스트 해결</small></div></div><div class="quest"><i id="q2">○</i><div><b>열매 판매</b><small id="goal2">열매를 판매해 씨앗 자금 마련</small></div></div><div class="quest"><i id="q3">○</i><div><b>농장을 성장시키기</b><small id="goal3">농작물 6개 수확</small></div></div><div class="meter"><div id="progress" style="width:0"></div></div><p class="help" id="tip">먼저 지도에서 마을을 선택해 주민을 만나 보세요!</p></div><div class="card"><h2>🎒 가방</h2><div class="bag" id="bag"></div></div><div class="card"><h2>🚏 이동하기</h2><div class="nav"><button data-scene="farm">🏡 농장</button><button data-scene="civic">🏛️ 자치마을</button><button data-scene="green">🌳 푸른마을</button><button data-scene="city">🏙️ 도시마을</button></div><p class="help">PC는 방향키 또는 WASD, 모바일은 지도 터치 또는 방향 버튼을 사용하세요.</p></div><div class="card foot"><small>진행 상황은 이 기기에 저장</small><button class="linklike" id="reset">새 게임</button></div></aside>
+<nav class="modebar" aria-label="게임 모드"><button data-mode="farm">🌾 농장</button><button data-mode="map">🧭 마을 탐험</button><button data-mode="town">🏗️ 마을 건설</button><button data-mode="home">🏡 집 꾸미기</button></nav><section class="game"><div class="mapbar"><div class="location" id="location">🏡 나의 농장</div><button class="action" id="mapBtn">🗺️ 마을 지도</button></div><canvas id="world" width="900" height="650" tabindex="0" aria-label="캐릭터가 이동할 수 있는 농장과 마을 지도"></canvas><div id="toast" class="toast" role="status"></div><div class="bottommap"><span>지도나 건물을 눌러 이동해요</span><div class="dpad"><button class="up" data-dir="up">▲</button><button class="left" data-dir="left">◀</button><button class="down" data-dir="down">▼</button><button class="right" data-dir="right">▶</button></div><button class="btn alt" id="backFarm">🏡 농장</button><button class="btn" id="interact">대화 / 행동</button></div><div id="citydock" class="citydock"><div class="dockhead"><b id="docktitle">건설 도구</b><div class="mini"><button id="expandBtn">토지 확장</button><button id="removeBtn">철거 / 이동</button></div></div><div class="catalog" id="catalog"></div><p class="hint" id="buildHint"></p></div></section>
+<aside class="side"><div class="card citypanel" id="citypanel"></div><div class="card" id="goalCard"><div class="foot"><h2>📒 탐험 수첩</h2><span class="tag">4학년 2학기</span></div><div class="quest"><i id="q1">○</i><div><b>마을 탐험</b><small id="goal1">3곳에서 주민 퀘스트 해결</small></div></div><div class="quest"><i id="q2">○</i><div><b>열매 판매</b><small id="goal2">열매를 판매해 씨앗 자금 마련</small></div></div><div class="quest"><i id="q3">○</i><div><b>농장을 성장시키기</b><small id="goal3">농작물 6개 수확</small></div></div><div class="meter"><div id="progress" style="width:0"></div></div><p class="help" id="tip">먼저 지도에서 마을을 선택해 주민을 만나 보세요!</p></div><div class="card"><h2>🎒 가방</h2><div class="bag" id="bag"></div></div><div class="card"><h2>🚏 이동하기</h2><div class="nav"><button data-scene="farm">🏡 농장</button><button data-scene="civic">🏛️ 자치마을</button><button data-scene="green">🌳 푸른마을</button><button data-scene="city">🏙️ 도시마을</button></div><p class="help">PC는 방향키 또는 WASD, 모바일은 지도 터치 또는 방향 버튼을 사용하세요.</p></div><div class="card foot"><small>진행 상황은 이 기기에 저장</small><button class="linklike" id="reset">새 게임</button></div></aside>
 </main><div id="overlay" class="overlay" role="dialog" aria-modal="true"><div class="dialog" id="dialog"></div></div>
 <script>
 'use strict';
 const $=id=>document.getElementById(id), C=$('world'),ctx=C.getContext('2d'), W=900,H=650;
 const fruits={apple:{icon:'🍎',label:'사과',price:18},peach:{icon:'🍑',label:'복숭아',price:24},grape:{icon:'🍇',label:'포도',price:30}};
 const crops={carrot:{icon:'🥕',label:'당근',cost:12,value:24,seconds:9},corn:{icon:'🌽',label:'옥수수',cost:23,value:45,seconds:15},berry:{icon:'🍓',label:'딸기',cost:36,value:66,seconds:22}};
-const def=()=>({coins:15,fruit:{apple:0,peach:0,grape:0},seed:{carrot:1,corn:0,berry:0},harvest:{carrot:0,corn:0,berry:0},plots:Array.from({length:6},()=>null),done:{},sold:0,totalHarvest:0,visits:[]});
+const def=()=>({coins:15,land:5,town:{},room:{},taxAt:0,fruit:{apple:0,peach:0,grape:0},seed:{carrot:1,corn:0,berry:0},harvest:{carrot:0,corn:0,berry:0},plots:Array.from({length:6},()=>null),done:{},sold:0,totalHarvest:0,visits:[]});
 let s;try{s=JSON.parse(localStorage.getItem('starlight-farm-v1'))||def()}catch{s=def()} if(!s.plots||!s.seed)s=def();
 let scene='farm',player={x:450,y:520},target=null,keys=new Set(),pending=null,last=performance.now(),toastTimer,activeQuestion=null;
 const villages={farm:{name:'🏡 나의 농장',color:'#adc986'},civic:{name:'🏛️ 자치마을',color:'#a7d49a',fruit:'apple'},green:{name:'🌳 푸른마을',color:'#aaca83',fruit:'peach'},city:{name:'🏙️ 도시마을',color:'#a8c5a0',fruit:'grape'}};
@@ -37,7 +40,7 @@ function quest(n){let f=villages[scene].fruit,already=!!s.done[n.id];activeQuest
 function shop(){modal('<h2>🏪 달빛 씨앗 상점</h2><p>열매와 수확물을 팔고, 새로운 씨앗을 골라 농장을 키워 보세요.</p><div class="tag">🪙 '+s.coins+' 골드</div><h3>판매하기</h3>');for(let [k,v] of Object.entries({...fruits,...crops})){let isFruit=k in fruits, qty=isFruit?s.fruit[k]:s.harvest[k],price=isFruit?v.price:v.value;let d=document.createElement('div');d.className='shoprow';d.innerHTML='<span><b>'+v.icon+' '+v.label+' × '+qty+'</b>개당 '+price+' 골드</span>';let b=button('모두 판매',()=>{if(qty===0)return;s.coins+=qty*price;if(isFruit){s.fruit[k]=0;s.sold+=qty}else{s.harvest[k]=0}update();shop();toast(qty*price+' 골드를 벌었어요!')});b.disabled=!qty;d.append(b);$('dialog').append(d)}
  let h=document.createElement('h3');h.textContent='씨앗 구매';$('dialog').append(h);for(const[k,v]of Object.entries(crops)){let d=document.createElement('div');d.className='shoprow';d.innerHTML='<span><b>'+v.icon+' '+v.label+' 씨앗</b>'+v.cost+' 골드 · 성장 '+v.seconds+'초</span>';let b=button('구매',()=>{if(s.coins<v.cost)return;s.coins-=v.cost;s.seed[k]++;update();shop()});b.disabled=s.coins<v.cost;d.append(b);$('dialog').append(d)}row(button('농장으로',close,true))}
 function plot(i){let p=s.plots[i];if(!p){modal('<h2>🌱 빈 밭</h2><p>심을 씨앗을 골라 주세요.</p>');for(const[k,v]of Object.entries(crops)){let d=document.createElement('div');d.className='shoprow';d.innerHTML='<span><b>'+v.icon+' '+v.label+'</b>씨앗 '+s.seed[k]+'개</span>';let b=button('심기',()=>{if(!s.seed[k])return;s.seed[k]--;s.plots[i]={type:k,ready:null};update();close();toast('씨앗을 심었어요! 밭을 다시 눌러 물을 주세요.')});b.disabled=!s.seed[k];d.append(b);$('dialog').append(d)}row(button('닫기',close,true));return}let v=crops[p.type];if(!p.ready){s.plots[i].ready=Date.now()+v.seconds*1000;update();toast('💧 물을 주었어요! '+v.seconds+'초 후 수확 가능');return}if(Date.now()>=p.ready){s.harvest[p.type]+=2;s.totalHarvest+=2;s.plots[i]=null;update();toast(v.icon+' '+v.label+' 2개 수확! 상점에서 팔 수 있어요.');return}toast('아직 자라고 있어요! '+Math.ceil((p.ready-Date.now())/1000)+'초 남음')}
-function spots(){if(scene==='farm'){let a=[{x:176,y:275,r:55,name:'씨앗 상점',run:shop},{x:725,y:295,r:55,name:'마을로 이동',run:worldMap}];for(let i=0;i<6;i++)a.push({x:340+(i%3)*110,y:405+Math.floor(i/3)*100,r:46,name:'농작물 밭',run:()=>plot(i),plot:i});return a}return [...npcs[scene].map(n=>({...n,r:54,run:()=>quest(n)})),{x:450,y:565,r:60,name:'농장으로',run:()=>travel('farm')}]}
+function spots(){if(scene==='farm'){let a=[{x:450,y:260,r:60,name:"우리집",run:()=>travel("home")},{x:176,y:275,r:55,name:'씨앗 상점',run:shop},{x:725,y:295,r:55,name:'마을로 이동',run:worldMap}];for(let i=0;i<6;i++)a.push({x:340+(i%3)*110,y:405+Math.floor(i/3)*100,r:46,name:'농작물 밭',run:()=>plot(i),plot:i});return a}return [...npcs[scene].map(n=>({...n,r:54,run:()=>quest(n)})),{x:450,y:565,r:60,name:'농장으로',run:()=>travel('farm')}]}
 function go(x,y,act){target={x:Math.max(35,Math.min(W-35,x)),y:Math.max(100,Math.min(H-25,y))};pending=act||null}
 function interact(){let nearest=spots().sort((a,b)=>Math.hypot(a.x-player.x,a.y-player.y)-Math.hypot(b.x-player.x,b.y-player.y))[0];if(nearest&&Math.hypot(nearest.x-player.x,nearest.y-player.y)<95)nearest.run();else toast('주민이나 밭 가까이 이동해요.')}
 function round(x,y,w,h,r,color){ctx.fillStyle=color;ctx.beginPath();ctx.roundRect(x,y,w,h,r);ctx.fill()}function oval(x,y,rx,ry,color){ctx.fillStyle=color;ctx.beginPath();ctx.ellipse(x,y,rx,ry,0,0,Math.PI*2);ctx.fill()}function text(t,x,y,size=21,color='#334633',weight=750){ctx.fillStyle=color;ctx.font=weight+' '+size+'px system-ui, sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(t,x,y)}function line(x,y,x2,y2,w,col){ctx.strokeStyle=col;ctx.lineWidth=w;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x2,y2);ctx.stroke()}
@@ -55,5 +58,186 @@ function frame(now){let dt=Math.min(.05,(now-last)/1000);last=now;let vx=(keys.h
 C.addEventListener('pointerdown',e=>{let r=C.getBoundingClientRect(),x=(e.clientX-r.left)*W/r.width,y=(e.clientY-r.top)*H/r.height;let a=spots().find(a=>Math.hypot(a.x-x,a.y-y)<a.r);if(a)go(a.x,a.y,a.run);else go(x,y)});
 const km={ArrowUp:'up',w:'up',ArrowDown:'down',s:'down',ArrowLeft:'left',a:'left',ArrowRight:'right',d:'right'};window.addEventListener('keydown',e=>{if($('overlay').classList.contains('open')){if(e.key==='Escape')close();return}if(km[e.key]){e.preventDefault();keys.add(km[e.key])}if(e.key==='e'||e.key===' '){e.preventDefault();interact()}});window.addEventListener('keyup',e=>keys.delete(km[e.key]));window.addEventListener('blur',()=>keys.clear());document.querySelectorAll('[data-dir]').forEach(b=>{let d=b.dataset.dir;b.addEventListener('pointerdown',e=>{e.preventDefault();b.setPointerCapture(e.pointerId);keys.add(d)});['pointerup','pointercancel','lostpointercapture'].forEach(t=>b.addEventListener(t,()=>keys.delete(d)))});
 document.querySelectorAll('[data-scene]').forEach(b=>b.onclick=()=>travel(b.dataset.scene));$('mapBtn').onclick=worldMap;$('backFarm').onclick=()=>travel('farm');$('interact').onclick=interact;$('help').onclick=()=>{modal('<h2>🌟 별빛마을에 오신 것을 환영해요!</h2><p>마을을 탐험하고 주민의 사회 퀘스트를 해결하면 열매를 받아요. 농장 상점에서 열매를 골드로 바꾸고 씨앗을 구매하세요. 밭에 씨앗을 심은 뒤 물을 주면 자라요. 수확한 농작물도 판매할 수 있어요!</p><p>목표: 세 마을 탐험, 열매 판매, 농작물 6개 수확.</p>');row(button('시작하기',close))};$('reset').onclick=()=>{modal('<h2>새 농장을 시작할까요?</h2><p>이 기기의 현재 진행 상황이 지워져요.</p>');row(button('새로 시작',()=>{s=def();travel('farm');update()}),button('취소',close,true))};$('overlay').addEventListener('click',e=>{if(e.target===$('overlay'))close()});
+/* Starlight Village expansion — original town and interior simulation */
+const buildings={
+ road:{name:'도로',ico:'🛣️',cost:8,desc:'주택을 연결하는 도로'},
+ house:{name:'주택',ico:'🏡',cost:65,desc:'수도·하수도·도로가 연결되면 주민 4명 입주'},
+ water:{name:'상수도',ico:'💧',cost:90,desc:'주민 20명에게 깨끗한 물 공급',capacity:20},
+ sewer:{name:'하수처리장',ico:'♻️',cost:100,desc:'주민 20명의 생활 하수 처리',capacity:20},
+ park:{name:'공원',ico:'🌳',cost:50,desc:'주민의 행복도를 높이는 쉼터'},
+ school:{name:'학교',ico:'🏫',cost:120,desc:'주민의 배움과 생활 환경 개선'},
+ clinic:{name:'보건소',ico:'🏥',cost:110,desc:'주민의 건강과 생활 환경 개선'},
+ market:{name:'생활 상점',ico:'🛒',cost:75,desc:'주민의 쇼핑과 생활 편의 향상'},
+ solar:{name:'태양광 발전',ico:'☀️',cost:95,desc:'친환경 에너지로 마을 발전'}
+};
+const furniture={
+ bed:{name:'원목 침대',ico:'🛏️',cost:45}, sofa:{name:'민트 소파',ico:'🛋️',cost:35},desk:{name:'책상',ico:'🪑',cost:25},book:{name:'책장',ico:'📚',cost:30},plant:{name:'화분',ico:'🪴',cost:12},rug:{name:'러그',ico:'🧶',cost:18},lamp:{name:'스탠드',ico:'💡',cost:20},table:{name:'식탁',ico:'🍽️',cost:35},tv:{name:'텔레비전',ico:'📺',cost:50}
+};
+function initCity(){
+ if(!s.town||typeof s.town!=='object')s.town={};if(!s.room||typeof s.room!=='object')s.room={};
+ if(![5,7,9].includes(s.land))s.land=5;
+ if(!s.cityStarted){s.town['4,4']='road';s.town['4,5']='road';s.cityStarted=true;}
+ if(!Number.isFinite(s.taxAt))s.taxAt=0;
+}
+initCity();
+villages.town={name:'🏗️ 별빛 신도시',color:'#c4dbb0'};villages.home={name:'🏡 나의 집',color:'#eadfc8'};
+let buildTool='house',roomTool='bed',hoverCell=null,moving=null;
+const baseUpdate=update,baseTravel=travel,basePaint=paint,baseSpots=spots,baseInteract=interact;
+const buildMode=()=>scene==='town'||scene==='home';
+const activeTool=()=>scene==='town'?buildTool:roomTool;
+const itemList=()=>scene==='town'?buildings:furniture;
+function stats(){
+ let values=Object.values(s.town),n=t=>values.filter(v=>v===t).length;
+ let houses=Object.entries(s.town).filter(([k,v])=>v==='house'),connected=houses.filter(([k])=>{let [x,y]=k.split(',').map(Number);return [[1,0],[-1,0],[0,1],[0,-1]].some(([a,b])=>s.town[(x+a)+','+(y+b)]==='road')}).length;
+ let potential=houses.length*4,water=n('water')*20,sewer=n('sewer')*20,pop=Math.min(connected*4,water,sewer);
+ let services=['park','school','clinic','market','solar'].filter(t=>n(t)>0).length;
+ let happy=pop?Math.min(100,45+services*11):0;return {houses:houses.length,connected,potential,water,sewer,pop,services,happy,n,income:Math.max(0,Math.floor(pop*(1+happy/100)))};
+}
+function unlocked(x,y){let lo=(9-s.land)/2;return x>=lo&&x<9-lo&&y>=lo&&y<9-lo}
+function selectTool(t){moving=null;if(scene==='town')buildTool=t;else roomTool=t;renderDock();}
+function renderDock(){
+ if(!buildMode())return;let isTown=scene==='town',tool=activeTool();
+ $('docktitle').textContent=isTown?'건설 도구 · 건물을 선택하고 땅을 터치':'가구 상점 · 가구를 선택하고 바닥을 터치';
+ $('expandBtn').style.display=isTown?'':'none';$('removeBtn').textContent=isTown?'철거':'가구 이동 / 판매';
+ $('removeBtn').classList.toggle('active',tool==='remove');
+ let items=itemList();$('catalog').innerHTML=Object.entries(items).map(([k,v])=>'<button data-tool="'+k+'" class="'+(tool===k?'active':'')+'"><span class="ico">'+v.ico+'</span><b>'+v.name+'</b><small>🪙 '+v.cost+'</small></button>').join('');
+ $('catalog').querySelectorAll('button').forEach(b=>b.onclick=()=>selectTool(b.dataset.tool));
+ $('buildHint').textContent=moving?'옮길 빈 칸을 선택하세요.':tool==='remove'?(isTown?'건물을 선택하면 철거하고 건설비의 절반을 돌려받아요.':'가구를 선택한 후 새로운 빈 칸을 선택하세요.'):isTown?(items[tool]?.desc||'')+' · '+(s.coins>=(items[tool]?.cost||0)?'빈 땅을 선택하세요.':'골드가 부족해요. 열매나 농작물을 판매하세요.'):'선택한 가구를 빈 칸에 놓으면 골드가 차감됩니다. 방 배치는 자동 저장돼요.';
+}
+function renderPanel(){
+ let panel=$('citypanel');if(!buildMode()){panel.classList.remove('visible');return}panel.classList.add('visible');
+ if(scene==='home'){let n=Object.keys(s.room).length;panel.innerHTML='<h2>🪴 나의 집</h2><div class="roomstatus"><b>'+n+'/20개 가구 배치</b><span>가구를 구매하여 방을 꾸며 보세요.</span></div><p>가구 이동 / 판매 모드를 선택하면 이미 구매한 가구를 무료로 옮기거나 판매할 수 있어요.</p><button class="btn alt" id="roomBack">🌾 농장 돌아가기</button>';$('roomBack').onclick=()=>travel('farm');return}
+ let a=stats(),pct=(v,max)=>max?Math.min(100,v/max*100):0,bar=(label,v,max)=>'<div class="service"><span>'+label+'</span><div class="meter"><div style="width:'+pct(v,max)+'%"></div></div><strong>'+v+'/'+max+'</strong></div>';
+ let wait=Math.max(0,Math.ceil((s.taxAt+30000-Date.now())/1000));
+ panel.innerHTML='<h2>🏘️ 마을 상황실</h2><div class="citystat"><div>주민 수<strong>'+a.pop+'명</strong></div><div>행복도<strong>'+a.happy+'%</strong></div><div>확보한 땅<strong>'+s.land*s.land+'칸</strong></div><div>생활시설<strong>'+a.services+'/5</strong></div></div><h3>기반시설 공급</h3>'+bar('💧 상수도',a.water,a.potential)+bar('♻️ 하수도',a.sewer,a.potential)+bar('🛣️ 도로',a.connected,a.houses)+'<div class="badge">'+(!a.houses?'첫 주택을 지어 보세요.':a.connected<a.houses?'주택 옆에 도로를 건설하세요.':a.water<a.potential?'상수도가 부족합니다.':a.sewer<a.potential?'하수처리 시설이 부족합니다.':a.happy<80?'공원과 생활시설을 지어 행복도를 높여요.':'마을이 잘 운영되고 있어요!')+'</div><button class="btn" id="taxBtn" '+(!a.income||wait?'disabled':'')+'>🪙 '+(wait?wait+'초 후 운영 수입':'운영 수입 '+a.income+' 골드 받기')+'</button><p>입주 주민 수와 행복도에 따라 30초마다 골드를 받을 수 있어요.</p>';
+ $('taxBtn').onclick=()=>{let t=stats();if(!t.income||Date.now()<s.taxAt+30000)return;s.coins+=t.income;s.taxAt=Date.now();update();toast('운영 수입 +'+t.income+' 골드!')};
+}
+update=function(){initCity();baseUpdate();let inBuild=buildMode();$('citydock').classList.toggle('visible',inBuild);document.querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('active',b.dataset.mode===scene||b.dataset.mode==='map'&&!['farm','town','home'].includes(scene)));$('interact').style.display=inBuild?'none':'';document.querySelector('.dpad').style.visibility=inBuild?'hidden':'';document.querySelector('.bottommap span').textContent=inBuild?'빈 칸을 눌러 배치하세요':'지도나 건물을 눌러 이동해요';renderDock();renderPanel();};
+travel=function(to){hoverCell=null;moving=null;baseTravel(to)};
+spots=function(){return buildMode()?[]:baseSpots()};
+interact=function(){if(buildMode())return;baseInteract()};
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>b.dataset.mode==='map'?worldMap():travel(b.dataset.mode));
+$('removeBtn').onclick=()=>{selectTool(activeTool()==='remove'?(scene==='home'?'bed':'house'):'remove')};
+$('expandBtn').onclick=()=>{if(scene!=='town')return;if(s.land===9){toast('이미 모든 땅을 확보했어요!');return}let price=s.land===5?120:240;modal('<h2>🗺️ 토지 확장</h2><p>현재 '+s.land+'×'+s.land+'칸에서 '+(s.land+2)+'×'+(s.land+2)+'칸으로 마을을 넓힐 수 있어요.</p><div class="tag">🪙 '+price+' 골드 필요 · 보유 '+s.coins+'</div>');let b=button('토지 구매',()=>{if(s.coins<price)return;s.coins-=price;s.land+=2;update();close();toast('새로운 땅을 확보했어요!')});b.disabled=s.coins<price;row(b,button('취소',close,true))};
+function placeCell(x,y){
+ let k=x+','+y,tool=activeTool();
+ if(scene==='town'){
+  if(!unlocked(x,y)){toast('먼저 토지를 확장하세요.');return}
+  let existing=s.town[k];if(tool==='remove'){if(!existing){toast('철거할 건물을 선택하세요.');return}let b=buildings[existing],refund=Math.floor(b.cost/2);modal('<h2>'+b.ico+' '+b.name+' 철거</h2><p>건물을 철거하면 '+refund+' 골드를 돌려받아요.</p>');row(button('철거하기',()=>{delete s.town[k];s.coins+=refund;update();close();toast('철거 완료 · +'+refund+' 골드')}),button('취소',close,true));return}
+  if(existing){let b=buildings[existing];toast(b.name+' · '+b.desc);return}
+  let b=buildings[tool];if(!b)return;if(s.coins<b.cost){toast('골드가 부족해요. 농장 상점에서 열매와 농작물을 판매하세요.');return}s.coins-=b.cost;s.town[k]=tool;update();toast(b.name+' 건설 완료! -'+b.cost+' 골드');
+ }else{
+  let existing=s.room[k];if(tool==='remove'){
+   if(moving){if(existing){if(k===moving){moving=null;renderDock()}else toast('빈 칸에 가구를 옮겨 주세요.');return}s.room[k]=s.room[moving];delete s.room[moving];moving=null;update();toast('가구를 옮겼어요!');return;}
+   if(!existing){toast('옮길 가구를 먼저 선택하세요.');return}let b=furniture[existing];modal('<h2>'+b.ico+' '+b.name+'</h2><p>무료로 위치를 바꾸거나 반값에 판매할 수 있어요.</p>');row(button('위치 바꾸기',()=>{moving=k;close();renderDock();toast('새 위치를 선택하세요.')}),button('판매 +'+Math.floor(b.cost/2),()=>{s.coins+=Math.floor(b.cost/2);delete s.room[k];update();close();toast('가구 판매 완료!')},true),button('취소',close,true));return;
+  }
+  if(existing){toast(furniture[existing].name+'이 놓여 있어요. 이동하려면 가구 이동 버튼을 눌러요.');return}
+  let b=furniture[tool];if(!b)return;if(s.coins<b.cost){toast('골드가 부족해요!');return}s.coins-=b.cost;s.room[k]=tool;update();toast(b.name+' 배치 완료! -'+b.cost+' 골드');
+ }
+}
+const isoTown={ox:450,oy:140,tw:43,th:23,nx:9,ny:9};
+const isoHome={ox:450,oy:196,tw:66,th:36,nx:5,ny:4};
+const iso=(g,x,y,z=0)=>[g.ox+(x-y)*g.tw,g.oy+(x+y)*g.th-z];
+function poly(points,fill,stroke=null,width=1){ctx.beginPath();points.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.closePath();ctx.fillStyle=fill;ctx.fill();if(stroke){ctx.lineWidth=width;ctx.strokeStyle=stroke;ctx.stroke()}}
+function tile(g,x,y,col,outline='#6d9b6d55'){poly([iso(g,x,y),iso(g,x+1,y),iso(g,x+1,y+1),iso(g,x,y+1)],col,outline,1.3)}
+function cuboid(g,x,y,w,d,z,h,col){
+ const a=iso(g,x,y,z),b=iso(g,x+w,y,z),c=iso(g,x+w,y+d,z),e=iso(g,x,y+d,z),A=iso(g,x,y,z+h),B=iso(g,x+w,y,z+h),C=iso(g,x+w,y+d,z+h),E=iso(g,x,y+d,z+h);
+ poly([e,c,C,E],col[1],'#35493624');poly([b,c,C,B],col[2],'#35493624');poly([A,B,C,E],col[0],'#35493624');
+}
+function isoTree(g,x,y,s=1){let [a,b]=iso(g,x,y);oval(a,b,11*s,5*s,'#476d3840');round(a-2*s,b-20*s,4*s,20*s,1,'#876348');oval(a,b-22*s,11*s,15*s,'#427954');oval(a-4*s,b-28*s,8*s,12*s,'#74ad69');oval(a+4*s,b-22*s,9*s,12*s,'#5d9861')}
+function panel(g,x,y,w,z,h,color){cuboid(g,x,y,w,.045,z,h,[color,color,'#81a4a6'])}
+function windows(g,x,y,z,rows,cols){for(let i=0;i<rows;i++)for(let j=0;j<cols;j++){let a=x+j*.17,b=y;panel(g,a,b,.10,z+i*12,8,'#315e75')}}
+function isoHouse(g,x,y,type){
+ let pal=type==='house'?['#f7ecd1','#d3ad89','#e9cba5']:type==='school'?['#ead3a4','#c39966','#dfba86']:type==='clinic'?['#f6f4e7','#c2d2cc','#dce1d9']:['#e7d3aa','#c39773','#dfc49c'];
+ let height=type==='house'?37:47;
+ cuboid(g,x+.12,y+.12,.75,.73,0,4,['#b0b8a0','#829c81','#91a88b']);
+ cuboid(g,x+.17,y+.18,.65,.63,4,height,pal);
+ // facade windows and doors, drawn on visible front wall
+ for(let j=0;j<2;j++){let a=iso(g,x+.27+j*.31,y+.815,24);poly([[a[0]-6,a[1]-4],[a[0]+3,a[1]+1],[a[0]+3,a[1]+11],[a[0]-6,a[1]+6]],'#527d8b','#fbf4d0',1.2);}
+ let a=iso(g,x+.46,y+.82,8);poly([[a[0]-5,a[1]-9],[a[0]+4,a[1]-4],[a[0]+4,a[1]+9],[a[0]-5,a[1]+4]],'#906546');
+ let z=height+4,rcol=type==='house'?'#ce7256':type==='school'?'#dc9a49':type==='clinic'?'#87afaa':'#659697';
+ if(type==='house'){
+  let p1=iso(g,x+.10,y+.11,z),p2=iso(g,x+.89,y+.11,z),p3=iso(g,x+.89,y+.89,z),p4=iso(g,x+.10,y+.89,z),ridge1=iso(g,x+.50,y+.11,z+21),ridge2=iso(g,x+.50,y+.89,z+21);
+  poly([p1,p4,ridge2,ridge1],'#b85c47','#85523a',1);poly([ridge1,ridge2,p3,p2],rcol,'#85523a',1);poly([p4,p3,ridge2],'#efc5a2','#85523a',1);
+  cuboid(g,x+.68,y+.29,.11,.11,z+8,22,['#b16e59','#8a574b','#9d695b']);
+ }else{
+  cuboid(g,x+.10,y+.10,.79,.79,z,6,[rcol,'#76918a','#527c79']);
+  let [px,py]=iso(g,x+.5,y+.52,z+17);text(type==='school'?'✦':type==='clinic'?'✚':'🛍',px,py,17,type==='clinic'?'#da7771':'#fff7d7');
+ }
+}
+function tank(g,x,y,col){let [a,b]=iso(g,x,y);oval(a,b,16,7,'#59776d55');round(a-14,b-31,28,30,4,col[1]);oval(a,b-31,14,7,col[0]);oval(a,b-1,14,6,col[1]);oval(a,b-31,9,4,col[2]);line(a+14,b-10,a+21,b-13,5,'#778e91')}
+function townBuilding(g,x,y,t){let [a,b]=iso(g,x+.5,y+.5);switch(t){
+ case 'road':tile(g,x,y,'#929e9d','#b5c1b5');poly([iso(g,x+.44,y+.05),iso(g,x+.56,y+.05),iso(g,x+.56,y+.42),iso(g,x+.44,y+.42)],'#f8eec5');poly([iso(g,x+.44,y+.6),iso(g,x+.56,y+.6),iso(g,x+.56,y+.95),iso(g,x+.44,y+.95)],'#f8eec5');return;
+ case 'house':case 'school':case 'clinic':case 'market':isoHouse(g,x,y,t);break;
+ case 'water':cuboid(g,x+.08,y+.10,.84,.79,0,4,['#cddfd6','#9eafa9','#b6cabe']);tank(g,x+.36,y+.4,['#b0e1e7','#70afbf','#57a1c4']);tank(g,x+.66,y+.65,['#b0e1e7','#70afbf','#57a1c4']);break;
+ case 'sewer':cuboid(g,x+.08,y+.10,.84,.79,0,4,['#bccfc5','#92aaa1','#a4bcb0']);tank(g,x+.3,y+.4,['#a1bdb4','#719089','#648777']);tank(g,x+.65,y+.7,['#b6c4a5','#879d85','#728d69']);break;
+ case 'park':tile(g,x,y,'#9ac581');isoTree(g,x+.25,y+.25,.9);isoTree(g,x+.75,y+.72,.95);poly([iso(g,x+.2,y+.8),iso(g,x+.33,y+.98),iso(g,x+.85,y+.48),iso(g,x+.72,y+.33)],'#eadaa9');let [px,py]=iso(g,x+.4,y+.65);oval(px,py,9,4,'#74b5c9');break;
+ case 'solar':cuboid(g,x+.15,y+.16,.70,.66,0,5,['#a9b9a4','#83988b','#97a89b']);cuboid(g,x+.18,y+.18,.64,.59,14,5,['#385a77','#223d57','#587997']);for(let j=1;j<4;j++){let p=iso(g,x+.18+j*.16,y+.18,19),q=iso(g,x+.18+j*.16,y+.77,19);line(...p,...q,1,'#8cb6d3')}break;
+ }
+ if(t!=='park') {let [px,py]=iso(g,x+.5,y+.5,-6);oval(px,py+2,5,2,'#426f4433')}
+}
+function ground(g){
+ let grad=ctx.createLinearGradient(0,0,0,H);grad.addColorStop(0,'#dceccc');grad.addColorStop(1,'#89b292');ctx.fillStyle=grad;ctx.fillRect(0,0,W,H);
+ poly([[0,480],[165,440],[320,505],[450,580],[590,650],[0,650]],'#9bc6c5');poly([[0,501],[174,459],[310,527],[430,594],[565,650],[0,650]],'#78b3c1');
+ for(let i=0;i<25;i++){let x=(i*71)%420,y=520+(i*43)%125;if(x<((y-480)*3))line(x,y,x+18,y-3,2,'#b0d8d3')}
+ let P=[iso(g,0,0),iso(g,9,0),iso(g,9,9),iso(g,0,9)];poly(P.map(([x,y])=>[x,y+16]),'#6d986c');poly([P[3],P[2],[P[2][0],P[2][1]+16],[P[3][0],P[3][1]+16]],'#68986d');poly([P[1],P[2],[P[2][0],P[2][1]+16],[P[1][0],P[1][1]+16]],'#507f60');
+ for(let y=0;y<9;y++)for(let x=0;x<9;x++){let open=unlocked(x,y);tile(g,x,y,open?((x+y)%2?'#a4cd91':'#afd19a'):((x+y)%2?'#88ae88':'#91b68e'),open?'#739d745c':'#729c8066');if(!open){let [a,b]=iso(g,x+.5,y+.5);text('·',a,b,25,'#628f78')}}
+ for(let y=0;y<9;y++)for(let x=0;x<9;x++){let t=s.town[x+','+y];if(t==='road')townBuilding(g,x,y,t)}
+ for(let sum=0;sum<=16;sum++)for(let x=0;x<9;x++){let y=sum-x;if(y<0||y>8)continue;let t=s.town[x+','+y];if(t&&t!=='road')townBuilding(g,x,y,t);else if(!unlocked(x,y)&&((x*7+y*13)%9===0))isoTree(g,x+.5,y+.5,1.1);else if(unlocked(x,y)&&!t&&((x*4+y*3)%7===0)){let [a,b]=iso(g,x+.5,y+.5);for(let j=0;j<3;j++)flower(a+j*6-6,b+j%2*4,'#fff4b5')}}
+ if(hoverCell&&unlocked(...hoverCell)){let [x,y]=hoverCell;poly([iso(g,x,y,3),iso(g,x+1,y,3),iso(g,x+1,y+1,3),iso(g,x,y+1,3)],'#fff5b02d','#fff3bd',3)}
+ let a=stats();round(26,78,191,74,14,'#f9fae9e8');text('별빛 신도시',121,98,17);text('주민 '+a.pop+'명  ·  '+a.happy+'% 행복',121,127,15,'#456c59');round(670,78,202,60,14,'#f9fae9e8');text('토지 '+s.land+' × '+s.land,771,98,16);text('건설 가능 '+(s.land*s.land-Object.keys(s.town).length)+'칸',771,120,14,'#52705a');
+}
+function roomFurniture(g,x,y,t){
+ let [a,b]=iso(g,x+.5,y+.5);
+ const wood=['#cba47d','#a77d59','#b38a65'],mint=['#b6d4bc','#6fa88f','#91bda7'],cream=['#f5eacb','#d6c59e','#e6d6ae'],dark=['#5c6465','#363c45','#474e53'];
+ if(t==='rug'){poly([iso(g,x+.1,y+.1,1),iso(g,x+.9,y+.1,1),iso(g,x+.9,y+.9,1),iso(g,x+.1,y+.9,1)],'#d78f79','#fff1d0',2);poly([iso(g,x+.22,y+.22,2),iso(g,x+.78,y+.22,2),iso(g,x+.78,y+.78,2),iso(g,x+.22,y+.78,2)],'#f2bf9c','#f8d9aa',1);return}
+ if(t==='bed'){cuboid(g,x+.12,y+.08,.78,.84,0,10,wood);cuboid(g,x+.15,y+.11,.72,.78,10,10,cream);cuboid(g,x+.16,y+.46,.70,.42,20,5,mint);cuboid(g,x+.24,y+.15,.52,.24,20,6,['#fffbed','#d9d6c7','#ebe6d5']);cuboid(g,x+.10,y+.06,.81,.09,0,38,wood)}
+ if(t==='sofa'){cuboid(g,x+.12,y+.2,.76,.62,0,16,mint);cuboid(g,x+.1,y+.16,.8,.15,14,27,mint);cuboid(g,x+.09,y+.2,.13,.62,10,18,mint);cuboid(g,x+.78,y+.2,.13,.62,10,18,mint);cuboid(g,x+.26,y+.37,.24,.23,16,4,cream)}
+ if(t==='desk'||t==='table'){for(let [dx,dy] of [[.14,.15],[.78,.15],[.14,.76],[.78,.76]])cuboid(g,x+dx,y+dy,.07,.07,0,28,wood);cuboid(g,x+.08,y+.10,.82,.76,28,5,wood);if(t==='desk'){cuboid(g,x+.22,y+.18,.3,.16,33,3,cream);cuboid(g,x+.55,y+.18,.14,.12,33,8,dark)}else{oval(a,b-35,15,6,'#fff9e7');oval(a,b-35,6,3,'#cc885b')}}
+ if(t==='book'){cuboid(g,x+.12,y+.12,.78,.35,0,65,wood);for(let i=0;i<3;i++){cuboid(g,x+.19,y+.49,.63,.04,8+i*19,3,wood);for(let j=0;j<4;j++)cuboid(g,x+.20+j*.14,y+.38,.10,.09,11+i*19,13,[['#7e9d80','#df996e','#e8c16e','#6e91ac'][j],'#96745e','#b69771'])}}
+ if(t==='plant'){round(a-12,b-21,24,22,6,'#bd8866');oval(a,b-22,12,5,'#805f45');line(a,b-26,a-2,b-56,3,'#568457');oval(a-12,b-44,13,7,'#75a76b');oval(a+9,b-52,12,7,'#8db77a');oval(a-2,b-62,9,11,'#5b965f')}
+ if(t==='lamp'){oval(a,b-1,13,6,'#b48b56');line(a,b-4,a,b-57,5,'#8c7659');poly([[a-11,b-61],[a+11,b-61],[a+18,b-39],[a-18,b-39]],'#e6ba67','#be9b56',2);oval(a,b-39,18,4,'#edce84')}
+ if(t==='tv'){cuboid(g,x+.15,y+.20,.70,.52,0,17,wood);cuboid(g,x+.19,y+.26,.62,.13,22,35,dark);let [px,py]=iso(g,x+.5,y+.45,45);text('✦',px,py,16,'#b7ddd9')}
+}
+function homePaint(g){
+ let grd=ctx.createLinearGradient(0,0,0,H);grd.addColorStop(0,'#f2e6cf');grd.addColorStop(1,'#d5c7af');ctx.fillStyle=grd;ctx.fillRect(0,0,W,H);let p=[iso(g,0,0),iso(g,5,0),iso(g,5,4),iso(g,0,4)];poly(p.map(([x,y])=>[x,y+16]),'#ad8e72');poly([p[3],p[2],[p[2][0],p[2][1]+16],[p[3][0],p[3][1]+16]],'#bb9675');poly([p[1],p[2],[p[2][0],p[2][1]+16],[p[1][0],p[1][1]+16]],'#9d7f68');
+ // two cutaway walls, windows and wall trim
+ let A=iso(g,0,0,103),B=iso(g,5,0,103),D=iso(g,0,4,103);poly([p[0],p[1],B,A],'#d7dfcc','#a4b29d',2);poly([p[0],p[3],D,A],'#e5ead6','#b6c3a8',2);for(let i=1;i<5;i++){let a=iso(g,i,0,0),b=iso(g,i,0,103);line(...a,...b,1,'#b5c4ae')}for(let i=1;i<4;i++){let a=iso(g,0,i,0),b=iso(g,0,i,103);line(...a,...b,1,'#cbd6bf')}
+ poly([iso(g,1,0,35),iso(g,2.7,0,35),iso(g,2.7,0,86),iso(g,1,0,86)],'#9dc8d3','#fff9e8',5);line(...iso(g,1.85,0,35),...iso(g,1.85,0,86),4,'#fff9e8');line(...iso(g,1,0,60),...iso(g,2.7,0,60),4,'#fff9e8');
+ for(let y=0;y<4;y++)for(let x=0;x<5;x++){tile(g,x,y,(x+y)%2?'#dcb68c':'#e2c19a','#b9947566');for(let k=.25;k<1;k+=.25){let a=iso(g,x+k,y),b=iso(g,x+k,y+1);line(...a,...b,1,'#bc997b5c')}}
+ for(let i=0;i<8;i++)for(let x=0;x<5;x++){let y=i-x;if(y<0||y>=4)continue;let t=s.room[x+','+y];if(t)roomFurniture(g,x,y,t)}
+ if(hoverCell){let [x,y]=hoverCell;poly([iso(g,x,y,3),iso(g,x+1,y,3),iso(g,x+1,y+1,3),iso(g,x,y+1,3)],'#fff8c945','#fff8c9',3)}
+ round(26,84,166,62,15,'#fffaf0bb');text('나의 작은 집',109,103,17);text(Object.keys(s.room).length+'개의 가구',109,126,14,'#80674e');round(707,84,165,62,15,'#fffaf0bb');text('내 취향대로',789,103,15);text('가구를 배치해요',789,126,13,'#80674e');
+}
+paint=function(){if(scene==='town'){ground(isoTown);return}if(scene==='home'){homePaint(isoHome);return}basePaint()};
+function cellAt(e){let r=C.getBoundingClientRect(),sx=(e.clientX-r.left)*W/r.width,sy=(e.clientY-r.top)*H/r.height,g=scene==='town'?isoTown:isoHome;
+ // First test furniture/building hitboxes above their actual floor cell.
+ let obj=scene==='town'?s.town:s.room;let candidates=Object.keys(obj).map(k=>k.split(',').map(Number)).sort((a,b)=>b[0]+b[1]-a[0]-a[1]);
+ if(activeTool()==='remove')for(let [x,y]of candidates){let [a,b]=iso(g,x+.5,y+.5);if(Math.abs(a-sx)<g.tw*.65&&sy>b-60&&sy<b+12)return [x,y]}
+ let tx=(sy-g.oy)/g.th,ty=(sx-g.ox)/g.tw,x=Math.floor((tx+ty)/2),y=Math.floor((tx-ty)/2);return x>=0&&x<g.nx&&y>=0&&y<g.ny?[x,y]:null;
+}
+C.addEventListener('pointerdown',e=>{if(!buildMode())return;e.preventDefault();e.stopImmediatePropagation();let a=cellAt(e);if(a)placeCell(...a)},true);
+C.addEventListener('pointermove',e=>{if(buildMode())hoverCell=cellAt(e)});C.addEventListener('pointerleave',()=>hoverCell=null);
+setInterval(()=>{if(scene==='town'&&!$('overlay').classList.contains('open'))renderPanel()},1000);
+
+/* Layered shadows, roof tiles, garden details and lively original scenery. */
+const plainHouse=house,plainTree=tree,plainPond=pond;
+house=function(x,y,w,h,roof,label){
+ plainHouse(x,y,w,h,roof,label);
+ // shingles and fascia sit on the existing house's sloping roof.
+ ctx.save();ctx.globalAlpha=.28;
+ let top=y-h/2-56,bot=y-h/2+12;
+ for(let i=1;i<5;i++){let yy=top+(bot-top)*i/5,half=(w/2+17)*i/5;line(x-half+3,yy,x+half-3,yy,2,'#745b43');for(let j=1;j<Math.floor(i*2.2);j++){let xx=x-half+j*(half*2)/(Math.floor(i*2.2));line(xx,yy-8,xx,yy-1,1.1,'#745b43')}}
+ ctx.restore();round(x-18,y+4,36,5,2,'#b79570');round(x-16,y+h*.46,32,7,2,'#c6b38b');
+ for(let side of [-1,1]){let xx=x+side*(w/2-21);round(xx-12,y+20,24,10,3,'#aa8058');oval(xx-6,y+18,5,7,'#608c5c');oval(xx+6,y+17,6,8,'#79a468');oval(xx,y+15,4,4,'#e8b47e')}
+ let wx=x-w*.34;round(wx-2,y-15,27,4,2,'#fdf0cc');let wx2=x+w*.15;round(wx2-2,y-15,27,4,2,'#fdf0cc');
+};
+tree=function(x,y,sc=1,fruit=false){plainTree(x,y,sc,fruit);ctx.save();ctx.translate(x,y);ctx.scale(sc,sc);oval(-17,-41,11,6,'#b2d39465');oval(3,-62,12,6,'#c0db9c55');oval(17,-27,12,7,'#3f7d4930');ctx.restore()};
+pond=function(x,y){plainPond(x,y);ctx.save();ctx.globalAlpha=.8;for(let i=0;i<6;i++){let a=x-60+i*21,b=y+20+5*Math.sin(i);oval(a,b,8,4,'#609d79');if(i%2===0){oval(a,b-2,3,3,'#f0d9ac');oval(a-2,b-4,2,3,'#f5e2b5')}}ctx.restore()};
+const richPaint=paint;paint=function(){richPaint();if(buildMode())return; // small ambient detail, without obscuring controls
+ const t=performance.now()/1000;for(let i=0;i<9;i++){let x=((i*113+50)+Math.sin(t*.5+i)*8)%W,y=110+(i*47)%220;oval(x,y,1.6,1.6,'#fff5d587')}
+};
+const prevHelp=$('help').onclick;$('help').onclick=()=>{modal('<h2>🌟 별빛마을 탐험대</h2><p>① 마을 탐험에서 주민의 사회 퀘스트를 해결하고 열매를 받으세요.</p><p>② 농장 상점에서 판매하고 씨앗을 구매해 농사를 지으세요.</p><p>③ 마을 건설에서 땅을 확장하고 도로, 주택, 상하수도, 공원과 생활시설을 지으세요. 주민의 행복도가 높아지면 운영 수입도 늘어요.</p><p>④ 집 꾸미기에서 번 골드로 가구를 구매하고 자유롭게 배치하세요.</p>');row(button('시작하기',close))};
+
 update();requestAnimationFrame(frame);if(!localStorage.getItem('starlight-intro')){try{localStorage.setItem('starlight-intro','1')}catch{};$('help').click()}
 </script></body></html>
