@@ -6,6 +6,8 @@
 </style>
 <style>
 :root{--ink:#263e39;--green:#3f806a;--cream:#fffaf0;--line:#d8e4d2}body{background:radial-gradient(ellipse at 50% 0,#f5f7dc,#dce9d7 60%,#c5dcc7);font-weight:600}.shell{max-width:1440px;grid-template-columns:minmax(0,1fr) 300px;gap:16px;padding:18px}.top{padding:5px 0}.brand .emblem{background:#ecce74;border:2px solid #faf8e9;box-shadow:0 5px 0 #a5834b44;border-radius:20px}.hud .pill{box-shadow:0 2px 8px #395b3c18;border:1px solid white}.game{background:#c0d8a6;border:4px solid #fdf9e9;box-shadow:0 11px 22px #3d5d3940;border-radius:28px}.card{border:1px solid #fff;border-radius:20px;background:#fdfbf0;box-shadow:0 5px 15px #3d5d3918}.card h2{font-size:16px}.modebar{grid-column:1/-1;display:flex;gap:8px;padding:6px;background:#fbfaec;border-radius:17px;box-shadow:0 3px 9px #4f684522}.modebar button{padding:11px 8px;flex:1;border-radius:12px;background:transparent;color:#547068;font-size:14px}.modebar button.active{background:#3d8066;color:white;box-shadow:0 2px 4px #34584030}.modebar button:active{transform:scale(.97)}.citydock{display:none;background:#fffaf0;border-top:2px solid #efead7;padding:10px 12px 12px}.citydock.visible{display:block}.dockhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:9px}.dockhead b{font-size:14px}.dockhead button{border-radius:10px;background:#e6edda;padding:7px 9px;font-size:12px}.catalog{display:flex;gap:7px;overflow-x:auto;padding:3px 2px 7px;scrollbar-width:thin}.catalog button{flex:0 0 92px;min-height:76px;border-radius:13px;background:#f4f1e1;border:2px solid #e4e4ce;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:12px}.catalog button.active{border-color:#3d8066;background:#e5f0d8}.catalog button .ico{font-size:23px;line-height:1.2}.catalog button small{font-size:11px;color:#856431}.citypanel{display:none}.citypanel.visible{display:block}.citystat{display:grid;grid-template-columns:1fr 1fr;gap:8px}.citystat div{border-radius:12px;background:#edf1e2;padding:10px 9px;font-size:12px}.citystat strong{display:block;font-size:21px;color:#3e7256;line-height:1.4}.service{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:10px 0;font-size:12px}.service .meter{flex:1;margin:0;height:7px}.service strong{min-width:56px;text-align:right}.citypanel .btn{width:100%;margin-top:9px;padding:9px 11px;font-size:13px}.citypanel p{font-size:12px;line-height:1.55;color:#667960}.citypanel h3{font-size:14px;margin:12px 0 5px}.citypanel .badge{background:#f4e0a2;color:#795d32;border-radius:10px;padding:7px;font-size:12px}.roomstatus{background:#edf1df;padding:10px;border-radius:12px;margin:10px 0;font-size:13px}.roomstatus b{font-size:18px}.roomstatus span{display:block;color:#667960;font-size:12px;margin-top:4px}.modebar button:focus-visible,.catalog button:focus-visible{outline:3px solid #e5ae49}.citydock .hint{font-size:12px;color:#557060;line-height:1.4;margin:0}.dockhead .mini{display:flex;gap:6px}.side .card:first-child{grid-column:auto}@media(max-width:850px){.shell{grid-template-columns:1fr;padding:8px;gap:9px}.modebar{gap:3px}.modebar button{font-size:12px;padding:9px 3px}.side{grid-template-columns:1fr 1fr}.citypanel{grid-column:1/-1}.side .card:first-child{grid-column:1/-1}.dockhead b{font-size:12px}.catalog button{flex-basis:81px;min-height:70px}.catalog button .ico{font-size:20px}.citydock{padding:8px}.dockhead .mini button{font-size:11px;padding:6px}.game{border-width:3px}.citypanel.visible{display:block}}@media(max-width:430px){.side{grid-template-columns:1fr}.side .card{grid-column:1/-1}.modebar button{white-space:nowrap}.bottommap span{max-width:110px}}
+</style><style>
+.game.buildmode{display:flex;flex-direction:column}.game.buildmode .mapbar{position:relative;top:auto;left:auto;right:auto;order:0;padding:9px 10px;background:#f9f8e9}.game.buildmode .citydock{order:1;border-top:0;border-bottom:1px solid #d7ddc7;padding:7px 9px 4px}.game.buildmode canvas{order:2}.game.buildmode .bottommap{order:3}.game.buildmode .toast{bottom:58px}.citydock .catalog button{flex-basis:77px;min-height:65px}.citydock .catalog button .ico{font-size:20px}.citydock .catalog button b{font-size:12px}.citydock .catalog button small{font-size:10px}.dockhead{margin-bottom:3px;flex-wrap:wrap}.dockhead b{flex:1;min-width:140px}.dockhead button.active{background:#3d8066;color:white}.maptools{display:flex;align-items:center;gap:5px;margin:3px 0 4px}.maptools button{background:#e9eadc;border:1px solid #d8decb;border-radius:9px;padding:6px 9px;min-width:31px;font-size:12px}.maptools button:hover{background:#dce9d4}.maptools span{font-size:11px;color:#63806b;margin-left:auto}.citypanel .complaints{margin:9px 0 8px;display:flex;flex-direction:column;gap:6px}.citypanel .complaint{font-weight:600;line-height:1.5;background:#ffeddc;border:1px solid #efd8bc;border-radius:11px;padding:9px;font-size:12px;color:#765134}.citypanel .complaint b{display:block;color:#a25f3c;font-size:12px}.citypanel .complaint.good{background:#e6f1da;color:#4b7252;border-color:#c5dfc0}.citypanel .service strong{min-width:43px}.citypanel .service{margin:8px 0}.citypanel .aspiration{font-size:11px;margin:4px 0}.citypanel .caption{font-size:10px;color:#7a8b75}.citypanel .badge{margin-top:8px}.game.buildmode .bottommap .dpad{display:none}.citypanel h2{display:flex;justify-content:space-between;align-items:center}.citypanel h2 small{font-size:11px;color:#7d8e78}.citypanel .citystat div{padding:8px}.citypanel .citystat strong{font-size:20px}.citydock .hint{font-size:11px;margin-bottom:4px}.maptools .navdir{display:flex;gap:3px}.maptools .navdir button{padding:5px 8px}.maptools .zoomval{margin-left:0;min-width:38px;text-align:center}.game.buildmode .mapbar .location{box-shadow:none;background:#e6efdb}.game.buildmode .mapbar .action{box-shadow:none;background:#e6efdb}.game.buildmode .mapbar{background:#faf8ec}.citypanel .report{padding:7px 9px;border-radius:11px;background:#e6eddc;color:#4a7056;font-size:12px}.citypanel .service .meter div.danger{background:#d59a6f}.game.buildmode .citydock{box-shadow:0 2px 0 #89947920}.citydock .catalog{padding-bottom:4px}@media(max-width:850px){.game.buildmode .mapbar{padding:5px 7px}.game.buildmode .citydock{padding:5px 6px}.citydock .catalog button{min-height:57px;flex-basis:70px}.dockhead .mini button{padding:5px 6px}.maptools span{font-size:10px}.maptools button{padding:5px 7px}.citydock .catalog button .ico{font-size:18px}}
 </style></head>
 <body>
 <main class="shell">
@@ -216,7 +218,7 @@ function cellAt(e){let r=C.getBoundingClientRect(),sx=(e.clientX-r.left)*W/r.wid
  if(activeTool()==='remove')for(let [x,y]of candidates){let [a,b]=iso(g,x+.5,y+.5);if(Math.abs(a-sx)<g.tw*.65&&sy>b-60&&sy<b+12)return [x,y]}
  let tx=(sy-g.oy)/g.th,ty=(sx-g.ox)/g.tw,x=Math.floor((tx+ty)/2),y=Math.floor((tx-ty)/2);return x>=0&&x<g.nx&&y>=0&&y<g.ny?[x,y]:null;
 }
-C.addEventListener('pointerdown',e=>{if(!buildMode())return;e.preventDefault();e.stopImmediatePropagation();let a=cellAt(e);if(a)placeCell(...a)},true);
+C.addEventListener('pointerdown',e=>{if(!buildMode())return;e.preventDefault();e.stopImmediatePropagation();if(scene==='town'){townPointerDown(e);return}let a=cellAt(e);if(a)placeCell(...a)},true);
 C.addEventListener('pointermove',e=>{if(buildMode())hoverCell=cellAt(e)});C.addEventListener('pointerleave',()=>hoverCell=null);
 setInterval(()=>{if(scene==='town'&&!$('overlay').classList.contains('open'))renderPanel()},1000);
 
@@ -238,6 +240,286 @@ const richPaint=paint;paint=function(){richPaint();if(buildMode())return; // sma
  const t=performance.now()/1000;for(let i=0;i<9;i++){let x=((i*113+50)+Math.sin(t*.5+i)*8)%W,y=110+(i*47)%220;oval(x,y,1.6,1.6,'#fff5d587')}
 };
 const prevHelp=$('help').onclick;$('help').onclick=()=>{modal('<h2>🌟 별빛마을 탐험대</h2><p>① 마을 탐험에서 주민의 사회 퀘스트를 해결하고 열매를 받으세요.</p><p>② 농장 상점에서 판매하고 씨앗을 구매해 농사를 지으세요.</p><p>③ 마을 건설에서 땅을 확장하고 도로, 주택, 상하수도, 공원과 생활시설을 지으세요. 주민의 행복도가 높아지면 운영 수입도 늘어요.</p><p>④ 집 꾸미기에서 번 골드로 가구를 구매하고 자유롭게 배치하세요.</p>');row(button('시작하기',close))};
+
+/* Open-grid town simulation. All visual elements are original Canvas artwork. */
+Object.assign(buildings,{
+ apartment:{name:'아파트',ico:'🏢',cost:180,desc:'주민 최대 16명, 기반시설 수요가 높아요'},
+ power:{name:'발전소',ico:'⚡',cost:105,desc:'전력 40명 공급',capacity:40},
+ waste:{name:'자원순환센터',ico:'🚛',cost:110,desc:'쓰레기 30명 처리',capacity:30},
+ police:{name:'경찰서',ico:'🚓',cost:120,desc:'주변 주민의 치안과 안전 향상'},
+ fire:{name:'소방서',ico:'🚒',cost:130,desc:'주변 화재 안전 확보'}
+});
+buildings.house.desc='도로 연결 시 주민 입주 · 최대 4명';
+buildings.solar.capacity=12;buildings.solar.desc='깨끗한 전력 12명 공급';
+buildings.water.desc='주민 20명에게 식수 공급 · 도로 연결 필요';
+buildings.sewer.desc='주민 20명의 생활 하수 처리 · 도로 연결 필요';
+buildings.park.desc='근처 주택 주민의 여가와 행복 향상';
+buildings.school.desc='도로로 연결된 근처 주택에 교육 서비스';
+buildings.clinic.desc='근처 주택의 의료 접근성과 건강 향상';
+buildings.market.desc='주변 주택의 생활 편의 향상';
+const CITY_N=21, CITY_C=10, NEIGH=[[0,1],[1,0],[0,-1],[-1,0]];
+const camera={x:10.5,y:10.5,zoom:1.12};let dragTown=null,cityGraph=null,cityGraphKey='',lastPlan='',cityLayoutKey='',cityPeople=[],cityPaintCount=0;
+const keyxy=(x,y)=>x+','+y,parsexy=k=>k.split(',').map(Number);
+const isHouse=t=>t==='house'||t==='apartment',capacityHouse=t=>t==='apartment'?16:4;
+const cityOldInit=initCity;
+initCity=function(){
+ cityOldInit();
+ if(!s.landTiles||s.mapFormat!==3){
+  let old=s.town,oldLand=s.land||5;s.town={};s.landTiles={};
+  const lo=(9-oldLand)/2;
+  for(let y=lo;y<9-lo;y++)for(let x=lo;x<9-lo;x++)s.landTiles[keyxy(x+6,y+6)]=true;
+  for(let [k,v]of Object.entries(old)){let [x,y]=parsexy(k);s.town[keyxy(x+6,y+6)]=v}
+  if(Object.values(s.town).every(t=>t==='road')&&s.landTiles['9,10']&&!s.town['9,10'])s.town['9,10']='house';
+  s.mapFormat=3;s.cityStarted=true;s.land=oldLand;
+ }
+};
+initCity();
+unlocked=function(x,y){return !!s.landTiles[keyxy(x,y)]};
+function inside(x,y){return x>=0&&y>=0&&x<CITY_N&&y<CITY_N}
+function adjacentLand(x,y){return NEIGH.some(([a,b])=>unlocked(x+a,y+b))}
+function landPrice(){let n=Object.keys(s.landTiles).length;return 18+Math.floor(Math.max(0,n-25)/10)*3}
+function graph(){
+ // connected street network, rooted at the original two town entrance tiles
+ let signature=Object.keys(s.town).sort().map(k=>k+':'+s.town[k]).join('|');
+ if(cityGraph&&signature===cityGraphKey)return cityGraph;
+ cityGraphKey=signature;
+ let roads=Object.keys(s.town).filter(k=>s.town[k]==='road'),roadset=new Set(roads),active=new Set(),seeds=['10,10','10,11'].filter(k=>roadset.has(k));
+ // Any existing road can become a town entrance if both starter roads are removed.
+ if(!seeds.length&&roads.length)seeds=[roads[0]];
+ let queue=seeds.slice();seeds.forEach(v=>active.add(v));
+ for(let i=0;i<queue.length;i++){let [x,y]=parsexy(queue[i]);for(let [a,b]of NEIGH){let k=keyxy(x+a,y+b);if(roadset.has(k)&&!active.has(k)){active.add(k);queue.push(k)}}}
+ const links=k=>{let [x,y]=parsexy(k);return NEIGH.map(([a,b])=>keyxy(x+a,y+b)).filter(v=>active.has(v))};
+ const around=k=>links(k).length>0;
+ const types={};for(let [k,t]of Object.entries(s.town)){if(t==='road')continue;(types[t]||=[]).push(k)}
+ cityGraph={signature,roads,roadset,active,links,around,types};
+ return cityGraph;
+}
+function within(k,targets,r,g){let [x,y]=parsexy(k);return targets.some(z=>g.around(z)&&Math.abs(parsexy(z)[0]-x)+Math.abs(parsexy(z)[1]-y)<=r)}
+const requirements=[
+ ['water','💧 식수','물 공급이 부족해요. 수도시설을 도로 옆에 지어 주세요.'],
+ ['sewer','♻️ 하수','하수가 처리되지 않아요. 하수처리장이 필요해요.'],
+ ['electric','⚡ 전력','정전이 잦아요. 발전소나 태양광 발전시설을 설치해 주세요.'],
+ ['waste','🚛 쓰레기','길에 쓰레기가 쌓이고 있어요. 자원순환센터가 필요해요.'],
+ ['park','🌳 공원','산책할 공간이 없어요. 집 가까이에 공원을 만들어 주세요.'],
+ ['school','🏫 교육','학교가 너무 멀어요. 주택 가까이에 학교를 지어 주세요.'],
+ ['clinic','🏥 의료','아플 때 갈 병원이 없어요. 보건소가 필요해요.'],
+ ['market','🛒 상점','장을 보러 가기 불편해요. 생활 상점을 건설해 주세요.'],
+ ['police','🚓 치안','밤길이 불안해요. 근처에 경찰서를 지어 주세요.'],
+ ['fire','🚒 소방','불이 나면 어쩌죠? 가까운 소방서가 필요해요.']
+];
+stats=function(){
+ let g=graph(),n=t=>(g.types[t]||[]).length,connected=t=>(g.types[t]||[]).filter(g.around),homes=Object.entries(s.town).filter(([k,t])=>isHouse(t)),linked=homes.filter(([k])=>g.around(k));
+ let potential=homes.reduce((sum,[k,t])=>sum+capacityHouse(t),0),demand=linked.reduce((sum,[k,t])=>sum+capacityHouse(t),0);
+ let capacities={water:connected('water').length*20,sewer:connected('sewer').length*20,electric:connected('power').length*40+connected('solar').length*12,waste:connected('waste').length*30};
+ let coverage={},complaints=[];
+ for(let [t,label,msg]of requirements){
+  let supplied;
+  if(t in capacities)supplied=Math.min(demand,capacities[t]);
+  else supplied=linked.reduce((sum,[k,v])=>sum+(within(k,g.types[t]||[],t==='school'||t==='clinic'?7:6,g)?capacityHouse(v):0),0);
+  coverage[t]=supplied;
+  if(demand&&supplied<demand)complaints.push({type:t,label,msg,count:demand-supplied});
+ }
+ if(potential>demand)complaints.unshift({type:'road',label:'🛣️ 교통',msg:'집 앞 도로가 다른 도로망과 연결되지 않았어요.',count:potential-demand});
+ let scores=requirements.map(([t])=>demand?coverage[t]/demand:0),weighted=scores.reduce((a,b,i)=>a+b*(i<4?1.8:1),0)/(7.2+6);
+ let happy=demand?Math.round(20+80*weighted):0,serviceRatio=demand?(scores[0]+scores[1]+scores[2]+scores[3])/4:0;
+ // Even a deprived household can temporarily live, but missing basic infrastructure limits occupancy and revenue.
+ let pop=Math.min(demand,Math.max(demand?1:0,Math.floor(demand*(.40+.60*serviceRatio))));
+ let income=Math.floor(pop*(.4+happy/100*1.5)),services=requirements.filter(([t])=>coverage[t]>0).length;
+ let lost=potential-pop;
+ return {houses:homes.length,connected:linked.length,potential,demand,water:capacities.water,sewer:capacities.sewer,pop,services,happy,n,income,complaints,coverage,capacities,g,lost};
+};
+function ensureMapTools(){
+ if($('maptools'))return;
+ let div=document.createElement('div');div.id='maptools';div.className='maptools';
+ div.innerHTML='<div class="navdir"><button data-cam="left" aria-label="왼쪽 보기">◀</button><button data-cam="up" aria-label="위쪽 보기">▲</button><button data-cam="down" aria-label="아래쪽 보기">▼</button><button data-cam="right" aria-label="오른쪽 보기">▶</button></div><button data-cam="minus" aria-label="축소">−</button><span class="zoomval" id="zoomval">112%</span><button data-cam="plus" aria-label="확대">＋</button><button data-cam="center">가운데</button><span>지도 드래그 · 확대/축소</span>';
+ $('citydock').insertBefore(div,$('buildHint'));
+ div.querySelectorAll('button').forEach(b=>b.onclick=()=>cameraMove(b.dataset.cam));
+}
+const oldDock=renderDock;
+renderDock=function(){
+ oldDock();
+ const game=document.querySelector('.game');game.classList.toggle('buildmode',buildMode());
+ if(!buildMode())return;
+ ensureMapTools();$('maptools').style.display=scene==='town'?'flex':'none';
+ if(scene!=='town')return;
+ $('docktitle').textContent='건설 주문 · 시설 선택 후 땅 터치';
+ $('expandBtn').textContent=buildTool==='land'?'토지 구매 중':'토지 구매';$('expandBtn').classList.toggle('active',buildTool==='land');
+ $('removeBtn').textContent=buildTool==='remove'?'철거 중':'철거';
+ if(buildTool==='land')$('buildHint').textContent='인접한 초록빛 미구매 토지 터치 → 한 칸 '+landPrice()+' 골드. 드래그하면 지도를 이동해요.';
+ else if(buildTool==='remove')$('buildHint').textContent='철거 모드 · 건물 선택 후 건설비 절반 환불';
+ else $('buildHint').textContent=(buildings[buildTool]?.desc||'')+' · '+(s.coins<(buildings[buildTool]?.cost||0)?'골드가 부족해요':'지도에서 빈 땅을 선택하세요.');
+ $('zoomval').textContent=Math.round(camera.zoom*100)+'%';
+};
+const oldPanel=renderPanel;
+renderPanel=function(){
+ if(scene!=='town'){oldPanel();return}
+ let p=$('citypanel');p.classList.add('visible');let a=stats(),n=Object.keys(s.landTiles).length;
+ let wait=Math.max(0,Math.ceil((s.taxAt+30000-Date.now())/1000)),sig=JSON.stringify([s.coins,a.pop,a.potential,a.happy,a.income,n,a.complaints,wait,a.coverage,a.capacities]);if(sig===lastPlan&&p.querySelector('#taxBtn'))return;lastPlan=sig;
+ let bar=(t,l,v,cap)=>{let v2=a.demand?Math.round(a.coverage[t]/a.demand*100):0;return '<div class="service"><span>'+l+'</span><div class="meter"><div class="'+(v2<100?'danger':'')+'" style="width:'+v2+'%"></div></div><strong>'+v+'/'+cap+'</strong></div>'};
+ p.innerHTML='<h2>시청 상황실 <small>별빛 신도시</small></h2><div class="citystat"><div>주민<strong>'+a.pop+'명</strong><span class="caption">최대 '+a.potential+'명</span></div><div>행복도<strong>'+a.happy+'%</strong><span class="caption">'+(a.happy>=80?'살기 좋은 도시':a.happy>=50?'보통':'불만이 많아요')+'</span></div><div>보유 토지<strong>'+n+'칸</strong><span class="caption">최대 '+CITY_N*CITY_N+'칸</span></div><div>운영 수입<strong>'+a.income+' G</strong><span class="caption">30초마다</span></div></div><h3>도시 기반시설 공급</h3>'+bar('water','💧 식수',a.capacities.water,a.demand)+bar('sewer','♻️ 하수',a.capacities.sewer,a.demand)+bar('electric','⚡ 전력',a.capacities.electric,a.demand)+bar('waste','🚛 쓰레기',a.capacities.waste,a.demand)+'<h3>주민 민원 ('+a.complaints.length+')</h3><div class="complaints">'+(a.complaints.length?a.complaints.map(m=>'<div class="complaint"><b>'+m.label+' · '+m.count+'명분 부족</b>“'+m.msg+'”</div>').join(''):'<div class="complaint good">'+(a.potential?'주민이 만족하고 있어요!':'아직 입주민이 없어요. 도로 옆에 주택을 지어 보세요.')+'</div>')+'</div><button class="btn" id="taxBtn" '+(!a.income||wait?'disabled':'')+'>🪙 '+(wait?wait+'초 후 수입 받기':a.income+' 골드 받기')+'</button><p>시설은 연결된 도로 옆에 지으세요. 공원·학교·보건소·경찰서·소방서는 주택과 가까워야 해요. 불만이 많아지면 입주와 수입이 줄어듭니다.</p>';
+ $('taxBtn').onclick=()=>{let t=stats();if(!t.income||Date.now()<s.taxAt+30000)return;s.coins+=t.income;s.taxAt=Date.now();update();toast('운영 수입 +'+t.income+' 골드!')};
+};
+const oldUpdateCity=update;
+update=function(){oldUpdateCity();document.querySelector('.game').classList.toggle('buildmode',buildMode())};
+$('expandBtn').onclick=()=>{if(scene!=='town')return;selectTool(buildTool==='land'?'house':'land');toast(buildTool==='land'?'보유한 땅과 인접한 토지를 눌러 구매하세요.':'건설 모드로 돌아왔어요.')};
+const oldPlace=placeCell;
+placeCell=function(x,y){
+ if(scene!=='town'){oldPlace(x,y);return}
+ let k=keyxy(x,y),t=buildTool;
+ if(!inside(x,y))return;
+ if(t==='land'){
+  if(unlocked(x,y)){toast('이미 보유한 땅입니다.');return}
+  if(!adjacentLand(x,y)){toast('보유한 땅과 맞닿은 토지부터 구매해요.');return}
+  let c=landPrice();if(s.coins<c){toast('토지 구매에 '+c+' 골드가 필요해요.');return}
+  s.coins-=c;s.landTiles[k]=true;update();toast('새 토지 1칸 확보! -'+c+' 골드');return
+ }
+ if(!unlocked(x,y)){toast('토지 구매 모드에서 먼저 땅을 확보하세요.');return}
+ // Ensure graph cache never remains stale after construction/razing.
+ oldPlace(x,y);
+};
+function cameraMove(t){
+ const step=1.8/camera.zoom;
+ if(t==='left'){camera.x-=step;camera.y+=step}else if(t==='right'){camera.x+=step;camera.y-=step}else if(t==='up'){camera.x-=step;camera.y-=step}else if(t==='down'){camera.x+=step;camera.y+=step}else if(t==='plus')camera.zoom=Math.min(2.25,camera.zoom*1.2);else if(t==='minus')camera.zoom=Math.max(.42,camera.zoom/1.2);else if(t==='center'){camera.x=10.5;camera.y=10.5;camera.zoom=1.12}
+ camera.x=Math.max(0,Math.min(CITY_N,camera.x));camera.y=Math.max(0,Math.min(CITY_N,camera.y));if($('zoomval'))$('zoomval').textContent=Math.round(camera.zoom*100)+'%';
+}
+function townGeo(){let tw=43*camera.zoom,th=23*camera.zoom;return {tw,th,ox:450-(camera.x-camera.y)*tw,oy:335-(camera.x+camera.y)*th,nx:CITY_N,ny:CITY_N}}
+function eventPos(e){let r=C.getBoundingClientRect();return {x:(e.clientX-r.left)*W/r.width,y:(e.clientY-r.top)*H/r.height}}
+function townCellAt(e){let q=eventPos(e),g=townGeo();
+ let tx=(q.y-g.oy)/g.th,ty=(q.x-g.ox)/g.tw,x=Math.floor((tx+ty)/2),y=Math.floor((tx-ty)/2);
+ if(buildTool==='remove'){let candidates=Object.keys(s.town).filter(k=>s.town[k]!=='road').map(parsexy).sort((a,b)=>b[0]+b[1]-a[0]-a[1]);for(let [a,b]of candidates){let [sx,sy]=iso(g,a+.5,b+.5);if(Math.abs(sx-q.x)<g.tw*.65&&q.y>sy-65*camera.zoom&&q.y<sy+9)return [a,b]}}
+ return inside(x,y)?[x,y]:null;
+}
+function townPointerDown(e){let p=eventPos(e);dragTown={p,x:camera.x,y:camera.y,drag:false,id:e.pointerId};try{C.setPointerCapture(e.pointerId)}catch{}}
+C.addEventListener('pointermove',e=>{if(scene!=='town')return;
+ let p=eventPos(e),g=townGeo();
+ if(dragTown&&e.pointerId===dragTown.id){let dx=p.x-dragTown.p.x,dy=p.y-dragTown.p.y;if(Math.hypot(dx,dy)>7||dragTown.drag){dragTown.drag=true;camera.x=dragTown.x-(dx/g.tw+dy/g.th)/2;camera.y=dragTown.y-(-dx/g.tw+dy/g.th)/2;camera.x=Math.max(0,Math.min(CITY_N,camera.x));camera.y=Math.max(0,Math.min(CITY_N,camera.y));hoverCell=null;return}}
+ hoverCell=townCellAt(e);
+},true);
+C.addEventListener('pointerup',e=>{if(scene!=='town'||!dragTown)return;let d=dragTown;dragTown=null;if(!d.drag){let c=townCellAt(e);if(c)placeCell(...c)}},true);
+C.addEventListener('pointercancel',()=>dragTown=null);
+C.addEventListener('wheel',e=>{if(scene!=='town')return;e.preventDefault();cameraMove(e.deltaY<0?'plus':'minus')},{passive:false});
+const oldCell=cellAt;cellAt=function(e){return scene==='town'?townCellAt(e):oldCell(e)};
+const legacyTownBuilding=townBuilding;
+function tinted(col,amount){return col}
+function detailWindow(x,y,w,h,side,z,rows,cols,g){
+ for(let r=0;r<rows;r++)for(let c=0;c<cols;c++){
+  let a=(c+.35)/cols,b=(c+.77)/cols,bottom=z+r*h/rows+1,top=bottom+h/rows*.56;
+  const points=side==='front'?[iso(g,x+a*w,y,bottom),iso(g,x+b*w,y,bottom),iso(g,x+b*w,y,top),iso(g,x+a*w,y,top)]:[iso(g,x,y+a*w,bottom),iso(g,x,y+b*w,bottom),iso(g,x,y+b*w,top),iso(g,x,y+a*w,top)];
+  poly(points,(r+c)%5===0?'#ebd5a5':'#6a9aa8','#d6e3dbaa',.6);
+ }
+}
+function localTower(g,type){
+ let [a,b]=iso(g,.5,.5);oval(a+6,b+4,34,14,'#344c3b28');
+ cuboid(g,.06,.06,.88,.88,0,4,['#cbd0c2','#9fae9f','#a8b9ae']);
+ cuboid(g,.16,.15,.68,.72,4,12,['#ded8c9','#bab5a7','#b9c1b8']);
+ let h=type==='apartment'?86:46,cols=type==='apartment'?3:2,rows=type==='apartment'?7:3;
+ cuboid(g,.22,.19,.60,.62,16,h,['#d9e1dd','#aebbb5','#bfcbc6']);
+ detailWindow(.22,.813,.60,h,'front',18,rows,cols,g);detailWindow(.823,.19,.62,h,'side',18,rows,cols,g);
+ if(type==='apartment'){for(let r=0;r<rows;r++)cuboid(g,.18,.81,.69,.095,18+r*12,2.6,['#e7e0cf','#a9ada4','#c0c2b8']);cuboid(g,.29,.27,.31,.29,16+h,12,['#819b9e','#6d8589','#799699'])}
+ cuboid(g,.19,.16,.66,.68,16+h,4,['#bec9c0','#90a49e','#a2b3a8']);
+ let [p,q]=iso(g,.38,.83,11);line(p,q,p+8,q+4,7,'#5a7980');
+}
+function localService(g,type){
+ const colors={police:['#a4c3ce','#839eab','#9eafba'],fire:['#e3b4a0','#b27c67','#d49a80'],waste:['#a1bca8','#809c8c','#8ba89b'],power:['#c9c3ad','#96958b','#acaba2']};
+ let color=colors[type],a=iso(g,.5,.5);oval(a[0]+5,a[1]+4,31,13,'#3b614d22');cuboid(g,.07,.07,.86,.86,0,3,['#c5cab9','#a3ae9e','#afbaaa']);cuboid(g,.15,.18,.70,.64,3,30,color);
+ if(type==='power'||type==='waste'){cuboid(g,.18,.22,.63,.56,33,4,['#7e9a8d','#6b8176','#8da99a']);for(let i=0;i<3;i++){cuboid(g,.22+i*.19,.28,.12,.18,37,5,['#9ca9a5','#718c83','#8c9d93'])}if(type==='power'){cuboid(g,.67,.32,.13,.13,37,31,['#c7b6a0','#8f8a80','#ab9d8a']);cuboid(g,.67,.32,.13,.13,61,6,['#bd745f','#ac6b58','#c08673'])}}
+ else {cuboid(g,.12,.16,.75,.70,33,5,[type==='police'?'#4b7491':'#b86252','#6f7f78','#89968b']);let [px,py]=iso(g,.5,.8,20);poly([[px-15,py-8],[px+10,py+4],[px+10,py+21],[px-15,py+9]],type==='fire'?'#ad5a4f':'#718b9e','#fff2ce',1.5);text(type==='police'?'★':'✚',px+1,py-21,15,'#fbf2dc')}
+}
+function roadShape(g,x,y,k,gph){
+ tile(g,x,y,'#a8b59f','#8c9d89');let color=gph.active.has(k)?'#697578':'#919b96',mark='#f3e4ae';
+ const pts=[iso(g,x+.18,y+.18),iso(g,x+.82,y+.18),iso(g,x+.82,y+.82),iso(g,x+.18,y+.82)];poly(pts,color);
+ const con=NEIGH.map(([a,b])=>gph.roadset.has(keyxy(x+a,y+b)));
+ // Road segments extend to connected edges. Yellow centerline and sidewalks.
+ if(con[0]||con[2]){poly([iso(g,x+.18,y),iso(g,x+.82,y),iso(g,x+.82,y+1),iso(g,x+.18,y+1)],color);if(con[0])line(...iso(g,x+.5,y+.66),...iso(g,x+.5,y+.94),1.3*camera.zoom,mark);if(con[2])line(...iso(g,x+.5,y+.06),...iso(g,x+.5,y+.34),1.3*camera.zoom,mark)}
+ if(con[1]||con[3]){poly([iso(g,x,y+.18),iso(g,x+1,y+.18),iso(g,x+1,y+.82),iso(g,x,y+.82)],color);if(con[1])line(...iso(g,x+.65,y+.5),...iso(g,x+.93,y+.5),1.3*camera.zoom,mark);if(con[3])line(...iso(g,x+.07,y+.5),...iso(g,x+.35,y+.5),1.3*camera.zoom,mark)}
+ if(con.filter(Boolean).length>=3){for(let i=0;i<4;i++){let xa=.22+i*.16;line(...iso(g,x+xa,y+.17),...iso(g,x+xa,y+.31),2*camera.zoom,'#dfe6de')}}
+}
+function hash(x,y,z=0){let k=Math.sin(x*123.4+y*78.2+z*11.1)*43858.5453;return k-Math.floor(k)}
+function inView(g,x,y,margin=125){let [a,b]=iso(g,x+.5,y+.5);return a>=-margin&&a<=W+margin&&b>=-margin&&b<=H+margin}
+function drawLocal(g,x,y,type,town){
+ const p=iso(g,x,y),zoom=camera.zoom;ctx.save();ctx.translate(...p);ctx.scale(zoom,zoom);const local={ox:0,oy:0,tw:43,th:23};
+ if(type==='apartment')localTower(local,type);
+ else if(['power','waste','police','fire'].includes(type))localService(local,type);
+ else{
+  let [a,b]=iso(local,.5,.5);
+  if(type!=='park')oval(a+6,b+5,27,11,'#355d472f');
+  if(['house','school','clinic','market'].includes(type)){
+   // low retaining wall, garden and paving around each property
+   cuboid(local,.03,.03,.94,.94,0,2,['#c4c9ae','#9fae90','#a5b598']);
+   legacyTownBuilding(local,0,0,type);
+   if(type!=='house'){
+    let h=51;detailWindow(.18,.815,.64,37,'front',9,3,3,local);detailWindow(.825,.18,.63,37,'side',9,3,3,local);
+   }else {isoTree(local,.11,.78,.48);let p=iso(local,.72,.89);oval(p[0],p[1],4,2,'#d7bb80');}
+  }else legacyTownBuilding(local,0,0,type);
+ }
+ ctx.restore();
+}
+function updatePeople(now,a){
+ let roads=[...a.g.active],signature=a.g.signature+'|'+a.pop;
+ if(cityLayoutKey!==signature){
+  cityLayoutKey=signature;cityPeople=[];
+  let count=Math.min(36,Math.max(roads.length>1?2:0,Math.ceil(a.pop*.55)));
+  for(let i=0;i<count;i++){
+   let k=roads[(i*7+3)%roads.length];if(!k)continue;let links=a.g.links(k),dest=links.length?links[i%links.length]:k;
+   cityPeople.push({from:k,to:dest,start:now-(i%4)*.55,speed:1.9+hash(i,0)*1.8,i,car:i%7===0&&roads.length>=4,complaint:a.complaints.length&&i%5===1});
+  }
+ }
+ for(let p of cityPeople){
+  let f=(now-p.start)/p.speed;
+  if(f>=1){let next=a.g.links(p.to).filter(v=>v!==p.from);if(!next.length)next=a.g.links(p.to);p.from=p.to;p.to=next.length?next[Math.floor(hash(p.i,Math.floor(now))*next.length)]:p.from;p.start=now;f=0}
+  let [x,y]=parsexy(p.from),[ex,ey]=parsexy(p.to);
+  p.x=x+.5+(ex-x)*f+(p.car?0:.29*(ey-y||.8));p.y=y+.5+(ey-y)*f-(p.car?0:.29*(ex-x||.8))
+ }
+}
+function drawPersonTown(g,p,a,now){
+ let [x,y]=iso(g,p.x,p.y),z=camera.zoom;if(x<-20||x>W+20||y<-30||y>H+30)return;
+ ctx.save();ctx.translate(x,y);ctx.scale(z,z);
+ if(p.car){
+  oval(1,0,10,5,'#354b3b45');let col=['#d77f63','#e0c471','#7fa8ad','#e4e9df'][p.i%4];
+  poly([[-10,-4],[2,-8],[11,-2],[-1,2]],col,'#4e6963',.5);poly([[-10,-4],[-1,2],[-1,7],[-10,1]],'#586f68');poly([[-1,2],[11,-2],[11,3],[-1,7]],col);poly([[-5,-6],[2,-8],[7,-5],[0,-3]],'#b6dae1');oval(-7,2,2,2,'#334a45');oval(7,4,2,2,'#334a45');
+ }else{
+  let bob=Math.sin(now*9+p.i)*1.2,colors=['#a96854','#658486','#dfbb68','#6d9c77','#b28caa'];oval(1,0,6,3,'#344b3d44');line(-2,-3,-3+bob,0,2.4,'#4c5348');line(2,-3,3-bob,0,2.4,'#4c5348');round(-4,-12,8,9,3,colors[p.i%colors.length]);oval(0,-16,4.6,5,'#edc9a0');oval(0,-19,4.8,2.5,'#705c4b');
+  if(p.complaint&&a.complaints.length&&Math.sin(now*.75+p.i)>-.55){round(-14,-36,28,16,7,'#fff8e6');poly([[-4,-21],[2,-16],[6,-21]],'#fff8e6');text('!',0,-28,14,'#b36b4d',800)}
+ }
+ ctx.restore();
+}
+function cityGround(g){
+ let now=performance.now()/1000,a=stats(),gp=a.g;
+ const grad=ctx.createLinearGradient(0,0,0,H);grad.addColorStop(0,'#bde0d6');grad.addColorStop(.65,'#adcbbf');grad.addColorStop(1,'#83baa9');ctx.fillStyle=grad;ctx.fillRect(0,0,W,H);
+ // Continuous surrounding terrain, subtle shaded checker textures and channel.
+ const items=[],roads=[];
+ for(let y=0;y<CITY_N;y++)for(let x=0;x<CITY_N;x++){
+  if(!inView(g,x,y))continue;let k=keyxy(x,y),owned=unlocked(x,y),near=adjacentLand(x,y),v=hash(x,y),t=s.town[k],water=(x===0||y===CITY_N-1);
+  let color=owned?['#a8c995','#accb99','#a1c28c','#b2d0a0'][Math.floor(v*4)]:water?'#83bfc1':['#94b49a','#9bbba0','#90b29a'][Math.floor(v*3)];
+  if(buildTool==='land'&&!owned&&near)color='#d4dc9b';
+  tile(g,x,y,color,owned?'#789c795c':buildTool==='land'&&near?'#b2a558':'#83a98f44');
+  if(owned&&t==='road')roads.push([x,y,k]);else if(t)items.push({x,y,t,k});
+  else if(owned){if(v>.89){let [a,b]=iso(g,x+.3,y+.72);for(let j=0;j<3;j++)oval(a+j*3,b+j%2,1.3,2.4,'#7da77a76')}}
+  else if(!water&&v>.83&&!(buildTool==='land'&&near))items.push({x,y,t:'wild',k});
+  if(buildTool==='land'&&!owned&&near){let [a,b]=iso(g,x+.5,y+.5);text('+',a,b,Math.max(10,18*camera.zoom),'#887a43')}
+  if(water&&!owned&&v>.6){let [a,b]=iso(g,x+.5,y+.5);line(a-7,b,a+7,b,2,'#b9d9d5')}
+ }
+ roads.forEach(([x,y,k])=>roadShape(g,x,y,k,gp));
+ // Depth-sort all scenery and moving citizens by ground coordinate.
+ updatePeople(now,a);
+ for(let p of cityPeople)items.push({x:p.x-.5,y:p.y-.5,t:'person',p});
+ items.sort((u,v)=>u.x+u.y-v.x-v.y);
+ for(let item of items){let {x,y,t,k,p}=item;if(t==='person'){drawPersonTown(g,p,a,now);continue}if(t==='wild'){let [px,py]=iso(g,x+.5,y+.5);ctx.save();ctx.translate(px,py);ctx.scale(camera.zoom,camera.zoom);let fake={ox:0,oy:0,tw:43,th:23};isoTree(fake,0,0,.75+hash(x,y)*.6);ctx.restore();continue}drawLocal(g,x,y,t,true);
+  if(t!=='road'&&t!=='park'&&!gp.around(k)){let [px,py]=iso(g,x+.5,y+.5,13);round(px-8,py-8,16,16,6,'#f4e6bf');text('!',px,py,12,'#9e7546')}
+ }
+ if(hoverCell&&!dragTown?.drag){let [x,y]=hoverCell;if(inside(x,y))poly([iso(g,x,y,1),iso(g,x+1,y,1),iso(g,x+1,y+1,1),iso(g,x,y+1,1)],'#fff9ca40','#fffce3',2.5)}
+ // Screen-space HUD, leaves the map itself uninterrupted.
+ round(14,14,191,56,13,'#f9f8e5ef');text('도시 생활 · '+a.pop+'명',109,29,16,'#365b4d');text('행복 '+a.happy+'%   민원 '+a.complaints.length+'건',109,51,13,'#56776b');
+ round(W-176,14,162,56,13,'#f9f8e5ef');text(Object.keys(s.landTiles).length+' / '+CITY_N*CITY_N+'칸',W-95,30,16,'#365b4d');text('보유 토지 · '+landPrice()+'G/칸',W-95,51,12,'#56776b');
+ // mini-map: navigate with map controls, highlight owned tiles and buildings
+ const mw=94,step=mw/CITY_N,mx=W-mw-17,my=H-mw-17;round(mx-5,my-5,mw+10,mw+10,8,'#eaf0e2e8');
+ for(let y=0;y<CITY_N;y++)for(let x=0;x<CITY_N;x++){let k=keyxy(x,y),t=s.town[k];ctx.fillStyle=t==='road'?'#6f7775':t?'#b97f63':unlocked(x,y)?'#a9c88b':'#d1e0cc';ctx.fillRect(mx+x*step,my+y*step,step-.3,step-.3)}
+ let view=Math.min(CITY_N,11/camera.zoom);ctx.strokeStyle='#416e69';ctx.lineWidth=1.6;ctx.strokeRect(mx+Math.max(0,camera.x-view/2)*step,my+Math.max(0,camera.y-view/2)*step,Math.min(view,CITY_N-Math.max(0,camera.x-view/2))*step,Math.min(view,CITY_N-Math.max(0,camera.y-view/2))*step);
+}
+const oldRichPaint=paint;
+paint=function(){if(scene==='town'){cityGround(townGeo());return}oldRichPaint()};
+const oldTravelCity=travel;
+travel=function(to){lastPlan='';dragTown=null;oldTravelCity(to);if(to!=='town'){cityPeople=[];cityLayoutKey=''};};
 
 update();requestAnimationFrame(frame);if(!localStorage.getItem('starlight-intro')){try{localStorage.setItem('starlight-intro','1')}catch{};$('help').click()}
 </script></body></html>
